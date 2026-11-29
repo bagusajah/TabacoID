@@ -9,6 +9,23 @@ bash "$HOME/.hermes/scripts/export-metrics.sh" >/dev/null 2>&1 || true
 
 cd /home/orangepi/TabacoID
 
+# Self-heal a leftover interrupted rebase: a pull --rebase conflict (in this
+# script or another agent's) leaves the repo mid-rebase and every later run
+# dies at the conflict markers — 2026-11-29 09:20 the repo sat stuck ~40min
+# until manual recovery. Salvage report files that exist only in the stranded
+# commit before aborting, so --abort cannot lose them. (BATON.md conflict
+# itself is prevented by the merge=union driver in .gitattributes; the aborted
+# commit's baton line is bookkeeping, the report md is the durable artifact.)
+if test -d .git/rebase-merge -o -d .git/rebase-apply \
+   && git rev-parse -q --verify REBASE_HEAD >/dev/null; then
+    echo "self-heal: leftover interrupted rebase — salvage + abort"
+    git ls-tree -r --name-only REBASE_HEAD -- docs/reports docs/trending docs/ambience \
+        | while read -r f; do
+            [ -f "$f" ] || git show "REBASE_HEAD:$f" > "$f"
+        done
+    git rebase --abort
+fi
+
 # Regenerate sitemap + trending-index on EVERY run (before the early-exit check)
 # so freshness does not depend on this script being the one that commits:
 # reports committed directly by the agent lane skip the commit path below,
