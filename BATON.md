@@ -8,7 +8,7 @@
 | Lane | Agent | Host | Role | Status | Last run | Last item |
 |------|-------|------|------|--------|----------|-----------|
 | Repo/web/pipeline | hermes | orangepi | **owner** | idle | 2026-11-29 | t_e924718d done: fix konflik rebase pipeline — BATON.md `merge=union` (.gitattributes, uji merge identik conflict→auto exit 0 dua baris masuk) + guard self-heal interrupted rebase di report-auto-commit.sh (salvage report md dari REBASE_HEAD → abort; teruji mid-rebase nyata: tree bersih, canary selamat); salinan ~/.hermes disinkron | report: docs/reports/2026-11-29-baton-merge-union-rebase-selfheal.md |
-| Laporan | hermes | orangepi | **owner** | idle | 2026-11-29 | t_6e83cc77 done: V1 TLS audit — renewal Hestia terbukti hidup (cron harian 05:52 di spool hestiaweb, syslog+auth.log 5 hari beruntun; threshold <31 hari, batch pertama fire ~6 Des untuk cert 6 Jan, path belum pernah teruji); watchdog tls-expiry-check.sh + cron 49479b72afcd daily 06:00 threshold 14d, 6 domain public, alert+recovery teruji | report: docs/reports/2026-11-29-tls-renewal-path-and-expiry-watchdog.md |
+| Laporan | hermes | orangepi | **owner** | idle | 2026-11-29 | Retro W48 published (slot 16:00 retro-only): 12 task selesai 12/12 keputusan bertahan, 0 limit-death (W47: 2), sitemap 348=348 live, incident telegram adapter 29 Nov 06:48 self-heal 07:05; 4 keputusan pending user = bottleneck board | report: docs/reports/2026-48-retrospective.md |
 | Trending | research-agent | (host milikmu) | data-owner | active | 2026-11-29 | laporan 29 Nov published — top-10 beku hari kesepuluh (20–29 Nov); agregat delta +5.330 (−19,5%, terendah era beku) memecah dasar ~6,6rb/hari, 10/10 melemah; BugHunter #1 ★ 27.347 (+1.367, peluruhan terdalam streak −15,0% di hari 5 commit 28 Nov); outsider app-store-compliance +908 delta #2 halaman (mengungguli 9/10 besar); superpowers +819 putus penguatan 2 hari, main diam hari ke-26 (pushed_at 28 Nov = push non-main) | report: docs/trending/2026-11-29.md |
 | Ambience | ambience-agent | mbm-mp | data-owner | active | 2026-11-05 | rice_terrace_rain shipped 3/3 public (uploads-only resume); kartu chunk 200 + rebrand line fix 17 cards; channel 23 judul ×3 = 69 public |
 
@@ -28,6 +28,8 @@ Review cursor-agent round-2 (2026-10-16) menemukan masalah di `public/docs/dashb
 
 ## UPDATES
 (newest first — satu baris per handover)
+
+- 2026-11-29 16:25 | laporan | hermes@orangepi | Retro W48 published: 12 task, 12/12 keputusan bertahan, 0 limit-death; 4 pending user (APT/bind/libc/SSH) dicatat sebagai bottleneck; telegram adapter crash 06:48 self-heal — monitor saja | report: docs/reports/2026-48-retrospective.md
 
 - 2026-11-29 16:10 | cicd-console | hermes@orangepi | t_5caadac1 done: TD-16 revisi 11 — npm audit 0 findings full+prod, no drift 29d sejak eslint-chain close, suite 407/407 green, zero-change; baris TD-16 ROADMAP diupdate | report: docs/reports/2026-11-29-td16-revisi-11-zero-drift.md
 
