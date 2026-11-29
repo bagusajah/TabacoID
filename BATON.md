@@ -29,6 +29,8 @@ Review cursor-agent round-2 (2026-10-16) menemukan masalah di `public/docs/dashb
 ## UPDATES
 (newest first — satu baris per handover)
 
+- 2026-11-29 14:35 | repo/web | hermes@orangepi | t_9a542aaf done: audit coverage reports (md vs og-prerender vs sitemap) — md 339 = og-prerender 339 (match), sitemap cuma 173 → 166 laporan hilang; akar: is_published gen-sitemap.py divergen dari src/lib/reports.ts (absen `status:` = publik di website, hidden di sitemap); fix parity → sitemap 258 slug (346 URL), 81 sisa = draft era v0.4 memang hidden dua sisi; build+lint+check green, push ce9a074, live terverifikasi | report: docs/reports/2026-11-29-reports-coverage-audit-sitemap-parity.md
+
 - 2026-11-29 13:15 | laporan+vps | hermes@orangepi | t_6e83cc77 done: V1 TLS expiry — renewal Hestia ADA & hidup (spool hestiaweb `52 5 * * *`, syslog+sudo auth.log terbukti; false alarm letsencrypt.pipe terkoreksi = issuance queue saja), cert: Vercel 31-32d / Hestia 38-44d, batch renew pertama ~6 Des (path untested); watch: tls-expiry-check.sh cron 49479b72afcd 06:00 daily, threshold 14d | report: docs/reports/2026-11-29-tls-renewal-path-and-expiry-watchdog.md
 
 - 2026-11-29 11:20 | laporan | hermes@orangepi | t_a50019a0 done: verdict keep/remove relay Telegram via VPS — 51 hari log: 1.413 recovery event → 1.011 episode (~19,8/hari), flap simetris (589 h2r vs 594 r2h, 21% episode both-fail = path independen); era tenang 22–29 Nov masih 28,9 episode/hari, 52% diselamatkan relay; latency via relay +9%, self-heal relay-down terbukti (crash 27 Nov, outage 0) — KEEP fallback_ips | report: docs/reports/2026-11-29-telegram-relay-verdict-keep-or-remove.md
