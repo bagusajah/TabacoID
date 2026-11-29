@@ -47,7 +47,10 @@ def is_published(report: pathlib.Path) -> bool:
     m = re.match(r"^---\r?\n([\s\S]*?)\r?\n---", fence)
     if not m:
         return True  # no frontmatter (trending digests) = public
-    return bool(re.search(r"^status:\s*published\s*$", m.group(1), re.M))
+    # Must match src/lib/reports.ts isPublished: absent status = public (legacy
+    # reports + trending digests), any non-'published' value (draft) = hidden.
+    s = re.search(r"^status:\s*(.*?)\s*$", m.group(1), re.M)
+    return not s or s.group(1) == "published"
 
 
 def main() -> None:
