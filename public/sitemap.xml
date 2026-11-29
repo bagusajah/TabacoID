@@ -1549,6 +1549,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://www.tabaco.id/reports/2026-11-29-reports-coverage-audit-sitemap-parity</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://www.tabaco.id/reports/2026-11-29-telegram-relay-verdict-keep-or-remove</loc>
     <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
