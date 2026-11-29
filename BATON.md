@@ -29,6 +29,8 @@ Review cursor-agent round-2 (2026-10-16) menemukan masalah di `public/docs/dashb
 ## UPDATES
 (newest first — satu baris per handover)
 
+- 2026-11-29 16:10 | cicd-console | hermes@orangepi | t_5caadac1 done: TD-16 revisi 11 — npm audit 0 findings full+prod, no drift 29d sejak eslint-chain close, suite 407/407 green, zero-change; baris TD-16 ROADMAP diupdate | report: docs/reports/2026-11-29-td16-revisi-11-zero-drift.md
+
 - 2026-11-29 14:35 | repo/web | hermes@orangepi | t_9a542aaf done: audit coverage reports (md vs og-prerender vs sitemap) — md 339 = og-prerender 339 (match), sitemap cuma 173 → 166 laporan hilang; akar: is_published gen-sitemap.py divergen dari src/lib/reports.ts (absen `status:` = publik di website, hidden di sitemap); fix parity → sitemap 258 slug (346 URL), 81 sisa = draft era v0.4 memang hidden dua sisi; build+lint+check green, push ce9a074, live terverifikasi | report: docs/reports/2026-11-29-reports-coverage-audit-sitemap-parity.md
 
 - 2026-11-29 13:15 | laporan+vps | hermes@orangepi | t_6e83cc77 done: V1 TLS expiry — renewal Hestia ADA & hidup (spool hestiaweb `52 5 * * *`, syslog+sudo auth.log terbukti; false alarm letsencrypt.pipe terkoreksi = issuance queue saja), cert: Vercel 31-32d / Hestia 38-44d, batch renew pertama ~6 Des (path untested); watch: tls-expiry-check.sh cron 49479b72afcd 06:00 daily, threshold 14d | report: docs/reports/2026-11-29-tls-renewal-path-and-expiry-watchdog.md
