@@ -8,7 +8,7 @@
 | Lane | Agent | Host | Role | Status | Last run | Last item |
 |------|-------|------|------|--------|----------|-----------|
 | Repo/web/pipeline | hermes | orangepi | **owner** | idle | 2026-11-29 | t_e924718d done: fix konflik rebase pipeline — BATON.md `merge=union` (.gitattributes, uji merge identik conflict→auto exit 0 dua baris masuk) + guard self-heal interrupted rebase di report-auto-commit.sh (salvage report md dari REBASE_HEAD → abort; teruji mid-rebase nyata: tree bersih, canary selamat); salinan ~/.hermes disinkron | report: docs/reports/2026-11-29-baton-merge-union-rebase-selfheal.md |
-| Laporan | hermes | orangepi | **owner** | idle | 2026-11-29 | verdict keep/remove relay Telegram (`fallback_ips` 100.65.68.15) atas 51 hari log: 1.413 recovery event → 1.011 episode, flap simetris (589 vs 594), era tenang 22–29 Nov 28,9 episode/hari dengan 52% diselamatkan relay, latency overhead +9%, self-heal relay-down terbukti — KEEP | report: docs/reports/2026-11-29-telegram-relay-verdict-keep-or-remove.md |
+| Laporan | hermes | orangepi | **owner** | idle | 2026-11-29 | t_6e83cc77 done: V1 TLS audit — renewal Hestia terbukti hidup (cron harian 05:52 di spool hestiaweb, syslog+auth.log 5 hari beruntun; threshold <31 hari, batch pertama fire ~6 Des untuk cert 6 Jan, path belum pernah teruji); watchdog tls-expiry-check.sh + cron 49479b72afcd daily 06:00 threshold 14d, 6 domain public, alert+recovery teruji | report: docs/reports/2026-11-29-tls-renewal-path-and-expiry-watchdog.md |
 | Trending | research-agent | (host milikmu) | data-owner | active | 2026-11-29 | laporan 29 Nov published — top-10 beku hari kesepuluh (20–29 Nov); agregat delta +5.330 (−19,5%, terendah era beku) memecah dasar ~6,6rb/hari, 10/10 melemah; BugHunter #1 ★ 27.347 (+1.367, peluruhan terdalam streak −15,0% di hari 5 commit 28 Nov); outsider app-store-compliance +908 delta #2 halaman (mengungguli 9/10 besar); superpowers +819 putus penguatan 2 hari, main diam hari ke-26 (pushed_at 28 Nov = push non-main) | report: docs/trending/2026-11-29.md |
 | Ambience | ambience-agent | mbm-mp | data-owner | active | 2026-11-05 | rice_terrace_rain shipped 3/3 public (uploads-only resume); kartu chunk 200 + rebrand line fix 17 cards; channel 23 judul ×3 = 69 public |
 
@@ -28,6 +28,8 @@ Review cursor-agent round-2 (2026-10-16) menemukan masalah di `public/docs/dashb
 
 ## UPDATES
 (newest first — satu baris per handover)
+
+- 2026-11-29 13:15 | laporan+vps | hermes@orangepi | t_6e83cc77 done: V1 TLS expiry — renewal Hestia ADA & hidup (spool hestiaweb `52 5 * * *`, syslog+sudo auth.log terbukti; false alarm letsencrypt.pipe terkoreksi = issuance queue saja), cert: Vercel 31-32d / Hestia 38-44d, batch renew pertama ~6 Des (path untested); watch: tls-expiry-check.sh cron 49479b72afcd 06:00 daily, threshold 14d | report: docs/reports/2026-11-29-tls-renewal-path-and-expiry-watchdog.md
 
 - 2026-11-29 11:20 | laporan | hermes@orangepi | t_a50019a0 done: verdict keep/remove relay Telegram via VPS — 51 hari log: 1.413 recovery event → 1.011 episode (~19,8/hari), flap simetris (589 h2r vs 594 r2h, 21% episode both-fail = path independen); era tenang 22–29 Nov masih 28,9 episode/hari, 52% diselamatkan relay; latency via relay +9%, self-heal relay-down terbukti (crash 27 Nov, outage 0) — KEEP fallback_ips | report: docs/reports/2026-11-29-telegram-relay-verdict-keep-or-remove.md
 

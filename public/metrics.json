@@ -1,5 +1,5 @@
-[{"date":"2026-11-29","job":"cicd-builder","api_calls":11,"input_tokens":50901,"output_tokens":2024,"reasoning_tokens":1372,"cache_tokens":93632},
-{"date":"2026-11-29","job":"daily-focus","api_calls":70,"input_tokens":84419,"output_tokens":66277,"reasoning_tokens":48713,"cache_tokens":2026496},
+[{"date":"2026-11-29","job":"cicd-builder","api_calls":15,"input_tokens":66765,"output_tokens":2975,"reasoning_tokens":2056,"cache_tokens":126464},
+{"date":"2026-11-29","job":"daily-focus","api_calls":92,"input_tokens":125152,"output_tokens":84449,"reasoning_tokens":60854,"cache_tokens":2677696},
 {"date":"2026-11-28","job":"cicd-builder","api_calls":38,"input_tokens":137893,"output_tokens":9110,"reasoning_tokens":6107,"cache_tokens":427200},
 {"date":"2026-11-28","job":"daily-focus","api_calls":175,"input_tokens":210951,"output_tokens":129109,"reasoning_tokens":98662,"cache_tokens":5249920},
 {"date":"2026-11-22","job":"cicd-builder","api_calls":33,"input_tokens":161774,"output_tokens":8282,"reasoning_tokens":6178,"cache_tokens":301952},
