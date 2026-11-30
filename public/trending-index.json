@@ -4177,5 +4177,97 @@
     "note": "Hari kesepuluh di tiga besar dengan ★ 67.563 (+555 sejak snapshot REST kemarin), delta kembali menyusut: +668 → +666 → +561 (−15,8% dari bacaan kemarin)."
    }
   ]
+ },
+ {
+  "slug": "2026-11-30",
+  "date": "2026-11-30",
+  "title": "Laporan Harian GitHub Trending — Senin, 30 November 2026",
+  "summary": "",
+  "repos": [
+   {
+    "repo": "elementalsouls/Claude-BugHunter",
+    "stars_today": 1221,
+    "lang": "Python",
+    "desc": "Bundel skill Claude Code untuk bug hunting dan red-team eksternal: 85 skill, 16 slash command, dan 681 pola laporan kerentanan dalam 24 kelas vuln inti, plus ma",
+    "rank": 1
+   },
+   {
+    "repo": "obra/superpowers",
+    "stars_today": 826,
+    "lang": "Shell",
+    "desc": "Kerangka skill agenik dan metodologi pengembangan perangkat lunak yang terbukti bekerja",
+    "rank": 2
+   },
+   {
+    "repo": "HKUDS/CLI-Anything",
+    "stars_today": 622,
+    "lang": "Python",
+    "desc": "Menjadikan semua perangkat lunak agent-native melalui CLI dengan direktori CLI-Hub",
+    "rank": 3
+   },
+   {
+    "repo": "jingyaogong/minimind",
+    "stars_today": 353,
+    "lang": "Python",
+    "desc": "Melatih LLM 64M milikmu sendiri dari nol hanya dalam dua jam",
+    "rank": 4
+   },
+   {
+    "repo": "cursor/plugins",
+    "stars_today": 175,
+    "lang": "TypeScript",
+    "desc": "Spesifikasi plugin Cursor dan koleksi plugin resmi pihak ketiga",
+    "rank": 5
+   },
+   {
+    "repo": "firecrawl/firecrawl",
+    "stars_today": 655,
+    "lang": "TypeScript",
+    "desc": "Infrastruktur pengetahuan untuk agen: pencarian, scraping, dan 550+ penyedia data lewat satu API",
+    "rank": 6
+   },
+   {
+    "repo": "nginx/nginx",
+    "stars_today": 94,
+    "lang": "C",
+    "desc": "Repositori resmi NGINX Open Source",
+    "rank": 7
+   },
+   {
+    "repo": "openvinotoolkit/openvino",
+    "stars_today": 101,
+    "lang": "C++",
+    "desc": "Toolkit sumber terbuka untuk mengoptimasi dan men-deploy inferensi AI",
+    "rank": 8
+   },
+   {
+    "repo": "cathrynlavery/diagram-design",
+    "stars_today": 530,
+    "lang": "HTML",
+    "desc": "Desain diagram bergaya editorial untuk Claude Code, Codex, Copilot, Cursor, Factory Droid, Qoder, dan Pi — 52 tipe diagram, HTML + SVG mandiri tanpa Mermaid",
+    "rank": 9
+   },
+   {
+    "repo": "mvanhorn/last30days-skill",
+    "stars_today": 552,
+    "lang": "Python",
+    "desc": "Skill agen AI untuk riset topik lintas Reddit, X, YouTube, HN, Polymarket, dan web",
+    "rank": 10
+   }
+  ],
+  "insights": [
+   {
+    "repo": "elementalsouls/Claude-BugHunter",
+    "note": "Hari kesebelas beruntun memuncaki halaman (streak #1 berjalan sejak [laporan 20 November](https://github.com/bagusajah/TabacoID/blob/main/docs/trending/2026-11-20.md)), dengan delta +1.221 — turun 10,"
+   },
+   {
+    "repo": "obra/superpowers",
+    "note": "Tetap #2 dengan ★ 329.891 (+740 sejak snapshot REST kemarin) dan ikut berbalik menguat: +819 → +826 (+0,9%) setelah kemarin turun 11,2% — salah satu dari empat anggota yang berbalik naik pagi ini."
+   },
+   {
+    "repo": "HKUDS/CLI-Anything",
+    "note": "Rebound persentase terbesar di papan: +561 → +622 (+10,9%), total ★ 68.171 (+608 sejak snapshot REST kemarin), delta naik dari #6 ke #5 halaman."
+   }
+  ]
  }
 ]
