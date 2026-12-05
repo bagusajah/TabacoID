@@ -4637,5 +4637,97 @@
     "note": "Pendinginan tiga hari berhenti: +723 → +618 → +577 kini berbalik tipis ke +585 (+1,4%), pembacaan penguatan pertama sejak 1 Desember, dengan total ★ 70.555 (+580 sejak snapshot REST kemarin)."
    }
   ]
+ },
+ {
+  "slug": "2026-12-05",
+  "date": "2026-12-05",
+  "title": "Laporan Harian GitHub Trending — Sabtu, 5 Desember 2026",
+  "summary": "",
+  "repos": [
+   {
+    "repo": "mattpocock/skills",
+    "stars_today": 694,
+    "lang": "Shell",
+    "desc": "Koleksi skill rekayasa perangkat lunak untuk agen coding — skill harian Matt Pocock yang kecil, komposabel, dan bekerja dengan model apa pun, \"bukan vibe coding",
+    "rank": 1
+   },
+   {
+    "repo": "bitcoin/bitcoin",
+    "stars_today": 49,
+    "lang": "C++",
+    "desc": "Pohon integrasi/staging Bitcoin Core, implementasi referensi Bitcoin",
+    "rank": 2
+   },
+   {
+    "repo": "thesysdev/openui",
+    "stars_today": 231,
+    "lang": "TypeScript",
+    "desc": "Standar terbuka untuk Generative UI",
+    "rank": 3
+   },
+   {
+    "repo": "andrewyng/openworker",
+    "stars_today": 297,
+    "lang": "Python",
+    "desc": "Aplikasi desktop \"AI coworker\" untuk kerja harian plus Harness SDK untuk membangun aplikasi agenik — bawa model sendiri, bisa berjalan lokal via Ollama",
+    "rank": 4
+   },
+   {
+    "repo": "Universidade-Livre/ciencia-da-computacao",
+    "stars_today": 59,
+    "lang": "—",
+    "desc": "Jalur pendidikan mandiri ilmu komputer (berbahasa Portugis)",
+    "rank": 5
+   },
+   {
+    "repo": "ravindu644/Droidspaces-OSS",
+    "stars_today": 135,
+    "lang": "Kotlin",
+    "desc": "Runtime kontainer ringan bergaya LXC untuk Android dan Linux — menjalankan distribusi Linux penuh secara native tanpa penalti performa",
+    "rank": 6
+   },
+   {
+    "repo": "BitterSecurity/Decepticon",
+    "stars_today": 28,
+    "lang": "Python",
+    "desc": "Agen peretasan otonom untuk red team",
+    "rank": 7
+   },
+   {
+    "repo": "Infisical/infisical",
+    "stars_today": 66,
+    "lang": "TypeScript",
+    "desc": "Platform sumber terbuka untuk pengamanan secrets, sertifikat, akses, dan AI agent",
+    "rank": 8
+   },
+   {
+    "repo": "cursor/plugins",
+    "stars_today": 279,
+    "lang": "TypeScript",
+    "desc": "Spesifikasi plugin Cursor dan koleksi plugin resmi pihak ketiga",
+    "rank": 9
+   },
+   {
+    "repo": "ChromeDevTools/chrome-devtools-mcp",
+    "stars_today": 158,
+    "lang": "TypeScript",
+    "desc": "Chrome DevTools untuk coding agent",
+    "rank": 10
+   }
+  ],
+  "insights": [
+   {
+    "repo": "mattpocock/skills",
+    "note": "Debut langsung di puncak: setelah 15 hari komposisi papan beku, repo ini masuk sebagai anggota baru dan langsung menjadi pemuncak dengan total ★ tertinggi di papan (★ 339.540, +694) — bahkan melebihi "
+   },
+   {
+    "repo": "bitcoin/bitcoin",
+    "note": "Kedatangan paling tak terduga: proyek berusia 16 tahun (dibuat 19 Desember 2010) yang biasanya jauh dari papan harian muncul di peringkat 2 meski delta kecil, +49."
+   },
+   {
+    "repo": "thesysdev/openui",
+    "note": "Delta ketiga tertinggi di papan (+231) dengan total ★ 17.193."
+   }
+  ]
  }
 ]
