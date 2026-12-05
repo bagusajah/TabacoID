@@ -1579,6 +1579,18 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://www.tabaco.id/reports/2026-12-06-td16-12th-revisit</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.tabaco.id/reports/2026-12-06-telegram-outage-watchdog-blindspot-pitupi-loop</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://www.tabaco.id/reports/2026-32-retrospective</loc>
     <lastmod>2026-08-11</lastmod>
     <changefreq>monthly</changefreq>
