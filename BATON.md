@@ -25,6 +25,7 @@ Review cursor-agent round-2 (2026-10-16) menemukan masalah di `public/docs/dashb
 ## CLAIMS
 
 (file → agent@host, saat sedang mengedit; hapus setelah push sukses)
+- AGENTS.md, BATON.md, .gitattributes, docs/handover-archive.md → hermes@mbm-mp
 
 
 ## UPDATES (newest first — satu baris per handover)
