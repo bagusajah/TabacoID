@@ -4729,5 +4729,97 @@
     "note": "Delta ketiga tertinggi di papan (+231) dengan total ★ 17.193."
    }
   ]
+ },
+ {
+  "slug": "2026-12-06",
+  "date": "2026-12-06",
+  "title": "Laporan Harian GitHub Trending — Minggu, 6 Desember 2026",
+  "summary": "",
+  "repos": [
+   {
+    "repo": "Infisical/infisical",
+    "stars_today": 499,
+    "lang": "TypeScript",
+    "desc": "Platform sumber terbuka untuk pengamanan secrets, sertifikat, akses, dan AI agent",
+    "rank": 1
+   },
+   {
+    "repo": "jundot/omlx",
+    "stars_today": 81,
+    "lang": "Python",
+    "desc": "Server inferensi LLM dengan continuous batching dan SSD caching untuk Apple Silicon — dikendalikan dari menu bar macOS",
+    "rank": 2
+   },
+   {
+    "repo": "unslothai/unsloth",
+    "stars_today": 181,
+    "lang": "Python",
+    "desc": "UI lokal untuk menjalankan dan melatih LLM serta model difusi — mendukung GGUF, MLX, Qwen4, dan lainnya",
+    "rank": 3
+   },
+   {
+    "repo": "mattpocock/skills",
+    "stars_today": 1125,
+    "lang": "Shell",
+    "desc": "Skill rekayasa perangkat lunak untuk agen coding — langsung dari direktori `.agents` Matt Pocock",
+    "rank": 4
+   },
+   {
+    "repo": "bitcoin/bitcoin",
+    "stars_today": 307,
+    "lang": "C++",
+    "desc": "Pohon integrasi/staging Bitcoin Core, implementasi referensi Bitcoin",
+    "rank": 5
+   },
+   {
+    "repo": "Niko1221/Strata",
+    "stars_today": 804,
+    "lang": "C++",
+    "desc": "Model AI besar di perangkat konsumen mana pun: instalasi satu klik untuk Windows/Linux/Mac dengan engine inferensi Intel, AMD, Nvidia, dan Apple",
+    "rank": 6
+   },
+   {
+    "repo": "ggml-org/llama.cpp",
+    "stars_today": 173,
+    "lang": "C++",
+    "desc": "Inferensi LLM dalam C/C++",
+    "rank": 7
+   },
+   {
+    "repo": "cursor/plugins",
+    "stars_today": 274,
+    "lang": "TypeScript",
+    "desc": "Spesifikasi plugin Cursor dan koleksi plugin resmi pihak ketiga",
+    "rank": 8
+   },
+   {
+    "repo": "thesysdev/openui",
+    "stars_today": 964,
+    "lang": "TypeScript",
+    "desc": "Standar terbuka untuk Generative UI",
+    "rank": 9
+   },
+   {
+    "repo": "Alishahryar1/free-claude-code",
+    "stars_today": 397,
+    "lang": "Python",
+    "desc": "Pakai Claude Code, Codex, dan 10+ harness lain secara gratis dari terminal, aplikasi, IDE, HP, maupun browser",
+    "rank": 10
+   }
+  ],
+  "insights": [
+   {
+    "repo": "Infisical/infisical",
+    "note": "Pemuncak baru: melompat dari rank 8 ke #1 dengan delta yang naik hampir delapan kali lipat (+66 → +499) dan total ★ 31.975."
+   },
+   {
+    "repo": "jundot/omlx",
+    "note": "Debut langsung di rank 2 meski delta kecil (+81, total ★ 24.484): papan hari ini memang sedang merendah, sehingga akumulasi konstan pun cukup untuk naik."
+   },
+   {
+    "repo": "unslothai/unsloth",
+    "note": "Debut di rank 3 (+181, ★ 81.221) dengan kombinasi pemicu rilis dan momentum eksternal terkuat di papan."
+   }
+  ]
  }
 ]
