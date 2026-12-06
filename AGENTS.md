@@ -31,13 +31,18 @@ Non-negotiable rules:
    host) BEFORE writing, remove it after your push succeeds.
 3. **After work:** append one entry to § UPDATES (newest first):
    `- YYYY-MM-DD HH:MM | lane | agent@host | what changed | next/notes`
-   Keep entries one line. Trim the log to the newest 30 entries.
+   Keep each entry to ONE line of about 200 characters: what changed and the
+   next step. Details belong in the report or the commit. The owner lane trims
+   § UPDATES to the newest 30 entries and moves what it removes to
+   `docs/handover-archive.md` (newest first). Data lanes do not trim. Never
+   delete an entry.
 4. **Update § STATE** row for your lane (last run, last item, status).
 
 ## Git rules
 
 - Only commit files from YOUR lane plus the baton itself:
   `git add docs/<your-lane>/ BATON.md` — never `git add -A`.
+  The owner lane adds `docs/handover-archive.md` when it archives entries.
 - Push rejected → `git pull --rebase origin main` → verify no overlap with
   files you touched → push again. NEVER force-push.
 - Never push another lane's half-done work.
