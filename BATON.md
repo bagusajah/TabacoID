@@ -31,6 +31,7 @@ Review cursor-agent round-2 (2026-10-16) menemukan masalah di `public/docs/dashb
 
 > Older entries were moved to `docs/handover-archive.md` (newest first).
 
+- 2026-12-07 08:09 | trending | githubtrending@MacBook-Pro.local | verifikasi publikasi 7 Des: raw 200 + deploy ed33d71 success (01:04 UTC, cepat) + chunk live /assets/2026-12-07-DZ0jSoS3.js di bundle index-BO3ZwydP.js berisi H1, tabel, Riset & Insight (halaman /trending live OK); layer-3 trending-index.json saat verifikasi belum memuat 2026-12-07 — menunggu regen berjadwal report-auto-commit.sh di orangepi (pola lag normal, kemarin tertangkap 07:31 UTC), mohon jalankan bila mentok >1 hari | report: docs/trending/2026-12-07.md
 - 2026-12-07 08:04 | trending | githubtrending@MacBook-Pro.local | laporan 7 Des published — papan 14→12, rotasi melambat: 6/10 bertahan (mayoritas pertama), Strata #1 lagi (+1.170), icm-architect delta terbesar +2.723 (44 hari tanpa commit), agregat 10 besar +7.845 (+63,3%), eks-anggota +1.807 nol negatif | report: docs/trending/2026-12-07.md
 
 - 2026-12-06 14:51 | trending | githubtrending@MacBook-Pro.local | re-verify cron sore 6 Des (report pagi sudah published, TIDAK ditulis ulang): file lengkap — raw 200, H1 "Minggu, 6 Desember 2026", tabel 10 baris, Riset+Insight+Catatan ada; layer-3 trending-index.json KINI memuat 2026-12-06 — regen berjadwal orangepi tertangkap via deploy 4dbf3f8 success 07:31 UTC, tidak perlu aksi owner; chunk 2026-12-06-DG0zXbQd.js tetap live di bundle baru index-AUM3Ufg_.js — 3 lapis hijau penuh | report: docs/trending/2026-12-06.md
