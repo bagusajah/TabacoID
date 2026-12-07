@@ -4821,5 +4821,97 @@
     "note": "Debut di rank 3 (+181, ★ 81.221) dengan kombinasi pemicu rilis dan momentum eksternal terkuat di papan."
    }
   ]
+ },
+ {
+  "slug": "2026-12-07",
+  "date": "2026-12-07",
+  "title": "Laporan Harian GitHub Trending — Senin, 7 Desember 2026",
+  "summary": "",
+  "repos": [
+   {
+    "repo": "Niko1221/Strata",
+    "stars_today": 1170,
+    "lang": "C++",
+    "desc": "Model AI besar di perangkat konsumen mana pun: instalasi satu klik untuk Windows/Linux/Mac dengan engine inferensi yang mendukung Intel, AMD, Nvidia, dan Apple",
+    "rank": 1
+   },
+   {
+    "repo": "bitcoin/bitcoin",
+    "stars_today": 276,
+    "lang": "C++",
+    "desc": "Pohon integrasi/staging Bitcoin Core, implementasi referensi Bitcoin",
+    "rank": 2
+   },
+   {
+    "repo": "andrewyng/openworker",
+    "stars_today": 427,
+    "lang": "Python",
+    "desc": "Aplikasi desktop \"AI coworker\" untuk kerja sehari-hari plus Harness SDK untuk membangun aplikasi agenik — bawa model cloud atau lokal pilihanmu",
+    "rank": 3
+   },
+   {
+    "repo": "jundot/omlx",
+    "stars_today": 306,
+    "lang": "Python",
+    "desc": "Server inferensi LLM dengan continuous batching dan SSD caching untuk Apple Silicon — dikendalikan dari menu bar macOS",
+    "rank": 4
+   },
+   {
+    "repo": "jesdga95/basalt",
+    "stars_today": 304,
+    "lang": "C++",
+    "desc": "Engine inferensi lokal yang dioptimalkan untuk GPU NVIDIA Blackwell",
+    "rank": 5
+   },
+   {
+    "repo": "Infisical/infisical",
+    "stars_today": 702,
+    "lang": "TypeScript",
+    "desc": "Platform sumber terbuka untuk pengamanan secrets, sertifikat, akses, dan AI agent",
+    "rank": 6
+   },
+   {
+    "repo": "ChromeDevTools/chrome-devtools-mcp",
+    "stars_today": 405,
+    "lang": "TypeScript",
+    "desc": "Chrome DevTools untuk coding agent",
+    "rank": 7
+   },
+   {
+    "repo": "RinDig/icm-architect",
+    "stars_today": 2723,
+    "lang": "Python",
+    "desc": "Skill agen untuk merancang proses, ide, atau masalah menjadi arsitektur workspace ICM — struktur folder sebagai arsitektur agen",
+    "rank": 8
+   },
+   {
+    "repo": "unslothai/unsloth",
+    "stars_today": 476,
+    "lang": "Python",
+    "desc": "UI lokal untuk menjalankan dan melatih LLM serta model difusi — mendukung GGUF, MLX, Qwen4, dan lainnya",
+    "rank": 9
+   },
+   {
+    "repo": "thesysdev/openui",
+    "stars_today": 1056,
+    "lang": "TypeScript",
+    "desc": "Standar terbuka untuk Generative UI",
+    "rank": 10
+   }
+  ],
+  "insights": [
+   {
+    "repo": "Niko1221/Strata",
+    "note": "Kembali ke puncak: dari rank 6 ke #1 dengan delta yang membesar dari +804 menjadi +1.170 (×1,46) dan total ★ 53.870."
+   },
+   {
+    "repo": "bitcoin/bitcoin",
+    "note": "Naik dari rank 5 ke #2 dengan delta stabil (+307 → +276, total ★ 91.696): pertumbuhan organik konstan tanpa pemicu rilis — [rilis terakhir masih Bitcoin Core 32.1](https://github.com/bitcoin/bitcoin/r"
+   },
+   {
+    "repo": "andrewyng/openworker",
+    "note": "Kembali ke 10 besar di rank 3 (+427, ★ 21.371) setelah kemarin sama sekali tidak ada di papan 14 repo dan hanya tercatat tumbuh +409 di luar papan."
+   }
+  ]
  }
 ]
