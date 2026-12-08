@@ -4913,5 +4913,97 @@
     "note": "Kembali ke 10 besar di rank 3 (+427, ★ 21.371) setelah kemarin sama sekali tidak ada di papan 14 repo dan hanya tercatat tumbuh +409 di luar papan."
    }
   ]
+ },
+ {
+  "slug": "2026-12-08",
+  "date": "2026-12-08",
+  "title": "Laporan Harian GitHub Trending — Selasa, 8 Desember 2026",
+  "summary": "",
+  "repos": [
+   {
+    "repo": "RinDig/icm-architect",
+    "stars_today": 1293,
+    "lang": "Python",
+    "desc": "Skill agen untuk merancang proses, ide, atau masalah menjadi arsitektur workspace ICM — struktur folder sebagai arsitektur agen",
+    "rank": 1
+   },
+   {
+    "repo": "Niko1221/Strata",
+    "stars_today": 2852,
+    "lang": "C++",
+    "desc": "Model AI besar di perangkat konsumen mana pun: instalasi satu klik untuk Windows/Linux/Mac dengan engine inferensi yang mendukung Intel, AMD, Nvidia, dan Apple",
+    "rank": 2
+   },
+   {
+    "repo": "bitcoin/bitcoin",
+    "stars_today": 573,
+    "lang": "C++",
+    "desc": "Pohon integrasi/staging Bitcoin Core, implementasi referensi Bitcoin",
+    "rank": 3
+   },
+   {
+    "repo": "thesysdev/openui",
+    "stars_today": 1306,
+    "lang": "TypeScript",
+    "desc": "Standar terbuka untuk Generative UI",
+    "rank": 4
+   },
+   {
+    "repo": "Infisical/infisical",
+    "stars_today": 582,
+    "lang": "TypeScript",
+    "desc": "Platform sumber terbuka untuk pengamanan secrets, sertifikat, akses, dan AI agent",
+    "rank": 5
+   },
+   {
+    "repo": "jesdga95/basalt",
+    "stars_today": 523,
+    "lang": "C++",
+    "desc": "Engine inferensi lokal yang dioptimalkan untuk GPU NVIDIA Blackwell",
+    "rank": 6
+   },
+   {
+    "repo": "magnitudedev/magnitude",
+    "stars_today": 1026,
+    "lang": "Rust",
+    "desc": "Engine inferensi sumber terbuka yang menyebarkan model ke GPU, RAM, dan SSD agar bisa berjalan di Mac dan PC sehari-hari — mendukung Apple Silicon, NVIDIA, AMD,",
+    "rank": 7
+   },
+   {
+    "repo": "unslothai/unsloth",
+    "stars_today": 483,
+    "lang": "Python",
+    "desc": "UI lokal untuk menjalankan dan melatih LLM serta model difusi — mendukung GGUF, MLX, Qwen4, dan lainnya",
+    "rank": 8
+   },
+   {
+    "repo": "jundot/omlx",
+    "stars_today": 305,
+    "lang": "Python",
+    "desc": "Server inferensi LLM dengan continuous batching dan SSD caching untuk Apple Silicon — dikendalikan dari menu bar macOS",
+    "rank": 9
+   },
+   {
+    "repo": "lukasz-madon/awesome-remote-job",
+    "stars_today": 1780,
+    "lang": "—",
+    "desc": "Daftar kurasi pekerjaan remote dan sumber dayanya — terinspirasi dari awesome-python",
+    "rank": 10
+   }
+  ],
+  "insights": [
+   {
+    "repo": "RinDig/icm-architect",
+    "note": "Menjangkau puncak: dari rank 8 ke #1 meski delta justru mendingin dari +2.723 menjadi +1.293 (×0,47), dengan total ★ 8.825."
+   },
+   {
+    "repo": "Niko1221/Strata",
+    "note": "Delta meledak dari +1.170 menjadi +2.852 (×2,44), terbesar se-papan hari ini, dengan total ★ 56.222 untuk repo berusia 2,5 bulan ([dibuat 24 September 2026](https://api.github.com/repos/Niko1221/Strat"
+   },
+   {
+    "repo": "bitcoin/bitcoin",
+    "note": "Turun satu anak tangga (2→3) tetapi deltanya justru naik dari +276 menjadi +573 (×2,08), total ★ 92.065."
+   }
+  ]
  }
 ]
