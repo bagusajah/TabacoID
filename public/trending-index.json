@@ -5189,5 +5189,111 @@
     "note": "Kembali ke 10 besar (13 → 3) meski deltanya mendingin (+465 → +344, ×0,74); total ★ 82.874, naik +751 dari snapshot REST 8 Desember (82.123, ±48 jam)."
    }
   ]
+ },
+ {
+  "slug": "2026-12-11",
+  "date": "2026-12-11",
+  "title": "Laporan Harian GitHub Trending — Jumat, 11 Desember 2026",
+  "summary": "",
+  "repos": [
+   {
+    "repo": "langbot-app/LangBot",
+    "stars_today": 832,
+    "lang": "Python",
+    "desc": "Platform bot IM agenik kelas produksi — agen AI yang bekerja langsung di percakapan Discord, Slack, Telegram, WeChat, dan lainnya",
+    "rank": 1
+   },
+   {
+    "repo": "magnitudedev/magnitude",
+    "stars_today": 1741,
+    "lang": "Rust",
+    "desc": "Engine inferensi sumber terbuka yang menyebarkan model ke GPU, RAM, dan SSD agar bisa berjalan di Mac dan PC sehari-hari",
+    "rank": 2
+   },
+   {
+    "repo": "mksglu/context-mode",
+    "stars_today": 438,
+    "lang": "JavaScript",
+    "desc": "Plugin lokal gratis yang menjaga output tool keluar dari context window agen coding",
+    "rank": 3
+   },
+   {
+    "repo": "forcedotcom/sf-skills",
+    "stars_today": 6,
+    "lang": "Python",
+    "desc": "Koleksi skill agen kurasi resmi Salesforce untuk membangun agen di platformnya",
+    "rank": 4
+   },
+   {
+    "repo": "NousResearch/hermes-agent",
+    "stars_today": 384,
+    "lang": "Python",
+    "desc": "Agen AI sumber terbuka dengan memori persisten yang tumbuh bersama penggunanya",
+    "rank": 5
+   },
+   {
+    "repo": "hindsightai/hindsight",
+    "stars_today": 2235,
+    "lang": "Python",
+    "desc": "Memori agen yang bisa belajar (agent memory that learns)",
+    "rank": 6
+   },
+   {
+    "repo": "XiaomingX/ai-money-maker-handbook",
+    "stars_today": 1184,
+    "lang": "CSS",
+    "desc": "Kumpulan panduan memanfaatkan AI untuk penghasilan sampingan",
+    "rank": 7
+   },
+   {
+    "repo": "zed-industries/gpui",
+    "stars_today": 948,
+    "lang": "Rust",
+    "desc": "Framework UI Rust sumber terbuka yang dipercepat GPU",
+    "rank": 8
+   },
+   {
+    "repo": "koala73/worldmonitor",
+    "stars_today": 239,
+    "lang": "TypeScript",
+    "desc": "Dasbor intelijen global real-time sumber terbuka, lengkap dengan REST API",
+    "rank": 9
+   },
+   {
+    "repo": "MiniMax-AI/minimax-code",
+    "stars_today": 201,
+    "lang": "TypeScript",
+    "desc": "MiniMax Code: menghadirkan kecerdasan di bawah kendali biaya dan perhatian",
+    "rank": 10
+   },
+   {
+    "repo": "elastic/elasticsearch",
+    "stars_today": 238,
+    "lang": "Java",
+    "desc": "Mesin pencari terdistribusi gratis dan sumber terbuka",
+    "rank": 11
+   },
+   {
+    "repo": "PurpleDoubleD/locally-uncensored",
+    "stars_today": 1102,
+    "lang": "TypeScript",
+    "desc": "Studio AI lokal serba-satu untuk desktop: chat, gambar, video, dan agen coding dalam satu aplikasi gratis tanpa cloud",
+    "rank": 12
+   }
+  ],
+  "insights": [
+   {
+    "repo": "langbot-app/LangBot",
+    "note": "Melompat dari rank 8 ke #1 dengan delta yang melonjak ×3,1 (+265 → +832); total REST 21.757, tumbuh +1.139 dalam 24 jam menurut REST-diff terhadap tabel kemarin."
+   },
+   {
+    "repo": "magnitudedev/magnitude",
+    "note": "Turun satu ke #2, tetapi deltanya kini empat hari beruntun menguat: +1.026 → +1.409 → +1.598 → +1.741; total 16.482 (REST-diff +1.658 dari tabel kemarin) — hari ini baru tersalip [hindsight](https://g"
+   },
+   {
+    "repo": "mksglu/context-mode",
+    "note": "Naik 6→3 dengan delta yang meledak ×3,8 (+114 → +438); total 35.854 (REST-diff +454)."
+   }
+  ]
  }
 ]
