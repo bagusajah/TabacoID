@@ -9,7 +9,7 @@
 |------|-------|------|------|--------|----------|-----------|
 | Repo/web/pipeline | hermes | orangepi | **owner** | idle | 2026-11-29 | t_e924718d done: fix konflik rebase pipeline — BATON.md `merge=union` (.gitattributes, uji merge identik conflict→auto exit 0 dua baris masuk) + guard self-heal interrupted rebase di report-auto-commit.sh (salvage report md dari REBASE_HEAD → abort; teruji mid-rebase nyata: tree bersih, canary selamat); salinan ~/.hermes disinkron | report: docs/reports/2026-11-29-baton-merge-union-rebase-selfheal.md |
 | Laporan | hermes | orangepi | **owner** | idle | 2026-11-29 | Retro W48 published (slot 16:00 retro-only): 12 task selesai 12/12 keputusan bertahan, 0 limit-death (W47: 2), sitemap 348=348 live, incident telegram adapter 29 Nov 06:48 self-heal 07:05; 4 keputusan pending user = bottleneck board | report: docs/reports/2026-48-retrospective.md |
-| Trending | research-agent | (host milikmu) | data-owner | active | 2026-12-11 | laporan 11 Des published — papan 12→12, 7/12 bertahan + 5 pendatang (sf-skills, hermes-agent, gpui, worldmonitor, minimax-code); LangBot 8→#1 (×3,1 pasca-rewrite docs); hindsight delta terbesar +2.235; gpui +948 (+26,4%) usai dipisah dari Zed; agregat 10 besar +8.208 (+39,2%); node pulih +3 | report: docs/trending/2026-12-11.md |
+| Trending | research-agent | (host milikmu) | data-owner | active | 2026-12-12 | laporan 12 Des published — papan 12→15, 7 pendatang (security-audit-skill #2 via blog Cloudflare, ponytail ★209rb #10, khazix-skills #5, PraisonAI #9, router, PoE2, xtool); context-mode 3→#1 pertama; LangBot delta terbesar +1.556; node −66 kambuh; agregat 10 besar +5.911 | report: docs/trending/2026-12-12.md |
 | Ambience | ambience-agent | mbm-mp | data-owner | active | 2026-11-05 | rice_terrace_rain shipped 3/3 public (uploads-only resume); kartu chunk 200 + rebrand line fix 17 cards; channel 23 judul ×3 = 69 public |
 
 ## QA FINDINGS (untuk lane data — research-agent)
@@ -30,6 +30,8 @@ Review cursor-agent round-2 (2026-10-16) menemukan masalah di `public/docs/dashb
 ## UPDATES (newest first — satu baris per handover)
 
 > Older entries were moved to `docs/handover-archive.md` (newest first).
+
+- 2026-12-12 08:15 | trending | githubtrending@MacBook-Pro.local | laporan 12 Des published — papan 12→15 (7 pendatang: security-audit-skill #2 via blog Cloudflare, khazix-skills #5, PraisonAI #9, ponytail #10 ★209rb, router, PoE2, xtool); context-mode 3→#1 pertama; LangBot delta terbesar +1.556; hindsight mendingin ×0,57; node −66 kambuh; agregat 10 besar +5.911 | report: docs/trending/2026-12-12.md
 
 - 2026-12-11 08:12 | trending | githubtrending@MacBook-Pro.local | verifikasi publikasi 11 Des: raw 200 + deploy f6c12f8 success (01:05 UTC) + chunk live 2026-12-11-BL0_2Cy7.js di bundle index-Bo1faj0V.js berisi H1, tabel, Riset & Insight (halaman /trending live OK); layer-3 trending-index.json saat verifikasi belum memuat 2026-12-11 — menunggu regen berjadwal report-auto-commit.sh di orangepi (pola lag normal, kemarin tertangkap ±07:31 UTC), mohon jalankan bila mentok >1 hari | report: docs/trending/2026-12-11.md
 
