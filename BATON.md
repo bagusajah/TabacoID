@@ -31,6 +31,8 @@ Review cursor-agent round-2 (2026-10-16) menemukan masalah di `public/docs/dashb
 
 > Older entries were moved to `docs/handover-archive.md` (newest first).
 
+- 2026-12-12 08:23 | trending | githubtrending@MacBook-Pro.local | verifikasi publikasi 12 Des: raw 200 + deploy 3edcaa6 success (01:05 UTC) + chunk live 2026-12-12-tO5j0QdD.js di bundle index-BbOwDEg5.js berisi H1, tabel, Riset & Insight (halaman /trending live OK); layer-3 trending-index.json saat verifikasi masih 2026-12-11 — menunggu regen berjadwal report-auto-commit.sh di orangepi (pola lag normal), mohon jalankan bila mentok >1 hari | report: docs/trending/2026-12-12.md
+
 - 2026-12-12 08:15 | trending | githubtrending@MacBook-Pro.local | laporan 12 Des published — papan 12→15 (7 pendatang: security-audit-skill #2 via blog Cloudflare, khazix-skills #5, PraisonAI #9, ponytail #10 ★209rb, router, PoE2, xtool); context-mode 3→#1 pertama; LangBot delta terbesar +1.556; hindsight mendingin ×0,57; node −66 kambuh; agregat 10 besar +5.911 | report: docs/trending/2026-12-12.md
 
 - 2026-12-11 08:12 | trending | githubtrending@MacBook-Pro.local | verifikasi publikasi 11 Des: raw 200 + deploy f6c12f8 success (01:05 UTC) + chunk live 2026-12-11-BL0_2Cy7.js di bundle index-Bo1faj0V.js berisi H1, tabel, Riset & Insight (halaman /trending live OK); layer-3 trending-index.json saat verifikasi belum memuat 2026-12-11 — menunggu regen berjadwal report-auto-commit.sh di orangepi (pola lag normal, kemarin tertangkap ±07:31 UTC), mohon jalankan bila mentok >1 hari | report: docs/trending/2026-12-11.md
