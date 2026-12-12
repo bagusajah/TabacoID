@@ -5295,5 +5295,132 @@
     "note": "Naik 6→3 dengan delta yang meledak ×3,8 (+114 → +438); total 35.854 (REST-diff +454)."
    }
   ]
+ },
+ {
+  "slug": "2026-12-12",
+  "date": "2026-12-12",
+  "title": "Laporan Harian GitHub Trending — Sabtu, 12 Desember 2026",
+  "summary": "",
+  "repos": [
+   {
+    "repo": "mksglu/context-mode",
+    "stars_today": 468,
+    "lang": "JavaScript",
+    "desc": "Plugin lokal gratis yang menjaga output tool keluar dari context window agen coding",
+    "rank": 1
+   },
+   {
+    "repo": "cloudflare/security-audit-skill",
+    "stars_today": 462,
+    "lang": "JavaScript",
+    "desc": "Skill agen coding untuk audit keamanan multi-fase dengan temuan terverifikasi yang dapat dibaca mesin",
+    "rank": 2
+   },
+   {
+    "repo": "langbot-app/LangBot",
+    "stars_today": 1556,
+    "lang": "Python",
+    "desc": "Agen AI yang bekerja langsung di percakapan — bot untuk Discord, Slack, Telegram, WeChat, dan lainnya",
+    "rank": 3
+   },
+   {
+    "repo": "koala73/worldmonitor",
+    "stars_today": 675,
+    "lang": "TypeScript",
+    "desc": "Dasbor intelijen global real-time sumber terbuka, lengkap dengan REST API dan server MCP",
+    "rank": 4
+   },
+   {
+    "repo": "KKKKhazix/khazix-skills",
+    "stars_today": 178,
+    "lang": "Python",
+    "desc": "Koleksi AI Skills sumber terbuka dari kreator 卡兹克: agent-cast, leader, storage-analyzer, dan lainnya untuk Claude Code, Codex & 40+ agen",
+    "rank": 5
+   },
+   {
+    "repo": "hindsightai/hindsight",
+    "stars_today": 1279,
+    "lang": "Python",
+    "desc": "Memori agen yang bisa belajar (agent memory that learns)",
+    "rank": 6
+   },
+   {
+    "repo": "forcedotcom/sf-skills",
+    "stars_today": 213,
+    "lang": "Python",
+    "desc": "Koleksi skill agen kurasi resmi Salesforce untuk membangun aplikasi",
+    "rank": 7
+   },
+   {
+    "repo": "MiniMax-AI/minimax-code",
+    "stars_today": 413,
+    "lang": "TypeScript",
+    "desc": "MiniMax Code: menghadirkan kecerdasan di bawah kendali biaya dan perhatian",
+    "rank": 8
+   },
+   {
+    "repo": "MervinPraison/PraisonAI",
+    "stars_today": 24,
+    "lang": "Python",
+    "desc": "Framework agen Python sumber terbuka yang berjalan penuh secara offline untuk tim dengan regulasi ketat",
+    "rank": 9
+   },
+   {
+    "repo": "DietrichGebert/ponytail",
+    "stars_today": 643,
+    "lang": "JavaScript",
+    "desc": "Membuat agen AI berpikir seperti senior dev paling malas di ruangan — kode terbaik adalah kode yang tak pernah ditulis",
+    "rank": 10
+   },
+   {
+    "repo": "weave-os/router",
+    "stars_today": 33,
+    "lang": "Go",
+    "desc": "Model router untuk sistem agenik — mengarahkan tiap prompt ke model yang tepat dalam <50 ms",
+    "rank": 11
+   },
+   {
+    "repo": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+    "stars_today": 17,
+    "lang": "Lua",
+    "desc": "Perencana build offline komunitas untuk game Path of Exile 2",
+    "rank": 12
+   },
+   {
+    "repo": "XiaomingX/ai-money-maker-handbook",
+    "stars_today": 1312,
+    "lang": "CSS",
+    "desc": "Kumpulan panduan memanfaatkan AI untuk penghasilan sampingan",
+    "rank": 13
+   },
+   {
+    "repo": "zed-industries/gpui",
+    "stars_today": 1080,
+    "lang": "Rust",
+    "desc": "Framework UI Rust sumber terbuka yang dipercepat GPU",
+    "rank": 14
+   },
+   {
+    "repo": "xtool-org/xtool",
+    "stars_today": 530,
+    "lang": "Swift",
+    "desc": "Pengganti Xcode lintas platform — bangun dan deploy aplikasi iOS dengan SwiftPM di Linux, Windows, macOS",
+    "rank": 15
+   }
+  ],
+  "insights": [
+   {
+    "repo": "mksglu/context-mode",
+    "note": "Naik 3→1 dan untuk pertama kalinya memimpin papan dalam deret Desember; deltanya stabil di puncak (+438 → +468) dengan total REST 36.830 — REST-diff +976 sejak tabel kemarin, jauh di atas delta halama"
+   },
+   {
+    "repo": "cloudflare/security-audit-skill",
+    "note": "Debut langsung di #2 dengan ★ 85.236, total terbesar kedua di papan hari ini setelah [ponytail](https://github.com/DietrichGebert/ponytail)."
+   },
+   {
+    "repo": "langbot-app/LangBot",
+    "note": "Turun 1→3 karena ditabrak dua pendatang, tetapi deltanya justru terbesar di papan: +1.556 (×1,87 dari +832; deret tiga hari +265 → +832 → +1.556), total REST 23.052 (REST-diff +1.295, +6,0% dari basis"
+   }
+  ]
  }
 ]
