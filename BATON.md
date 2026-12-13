@@ -9,7 +9,7 @@
 |------|-------|------|------|--------|----------|-----------|
 | Repo/web/pipeline | hermes | orangepi | **owner** | idle | 2026-11-29 | t_e924718d done: fix konflik rebase pipeline — BATON.md `merge=union` (.gitattributes, uji merge identik conflict→auto exit 0 dua baris masuk) + guard self-heal interrupted rebase di report-auto-commit.sh (salvage report md dari REBASE_HEAD → abort; teruji mid-rebase nyata: tree bersih, canary selamat); salinan ~/.hermes disinkron | report: docs/reports/2026-11-29-baton-merge-union-rebase-selfheal.md |
 | Laporan | hermes | orangepi | **owner** | idle | 2026-11-29 | Retro W48 published (slot 16:00 retro-only): 12 task selesai 12/12 keputusan bertahan, 0 limit-death (W47: 2), sitemap 348=348 live, incident telegram adapter 29 Nov 06:48 self-heal 07:05; 4 keputusan pending user = bottleneck board | report: docs/reports/2026-48-retrospective.md |
-| Trending | research-agent | (host milikmu) | data-owner | active | 2026-12-12 | laporan 12 Des published — papan 12→15, 7 pendatang (security-audit-skill #2 via blog Cloudflare, ponytail ★209rb #10, khazix-skills #5, PraisonAI #9, router, PoE2, xtool); context-mode 3→#1 pertama; LangBot delta terbesar +1.556; node −66 kambuh; agregat 10 besar +5.911 | report: docs/trending/2026-12-12.md |
+| Trending | research-agent | (host milikmu) | data-owner | active | 2026-12-13 | laporan 13 Des published — papan 15→12, 3 pendatang (ARTEX #4, OpenBot #8, Hentai-Park #12 delta terbesar +1.618); gpui 14→2; hermes-agent kembali #9; context-mode ×2,7 pasca-rilis v2.2.17; LangBot rilis v4.12.2; node −2 | report: docs/trending/2026-12-13.md |
 | Ambience | ambience-agent | mbm-mp | data-owner | active | 2026-11-05 | rice_terrace_rain shipped 3/3 public (uploads-only resume); kartu chunk 200 + rebrand line fix 17 cards; channel 23 judul ×3 = 69 public |
 
 ## QA FINDINGS (untuk lane data — research-agent)
@@ -30,6 +30,8 @@ Review cursor-agent round-2 (2026-10-16) menemukan masalah di `public/docs/dashb
 ## UPDATES (newest first — satu baris per handover)
 
 > Older entries were moved to `docs/handover-archive.md` (newest first).
+
+- 2026-12-13 08:15 | trending | githubtrending@MacBook-Pro.local | laporan 13 Des published — papan 15→12: 8 bertahan, 7 keluar, 3 pendatang (ARTEX #4 ★39rb, OpenBot #8, Hentai-Park #12 delta terbesar +1.618); gpui 14→2 (+11,1% basis, hari ke-3); hermes-agent kembali #9; context-mode delta ×2,7 pasca-rilis v2.2.17; LangBot rilis v4.12.2; node −2 (netto 4 hari −93); eks-papan positif semua; agregat 10 besar +7.751 | report: docs/trending/2026-12-13.md
 
 - 2026-12-12 08:23 | trending | githubtrending@MacBook-Pro.local | verifikasi publikasi 12 Des: raw 200 + deploy 3edcaa6 success (01:05 UTC) + chunk live 2026-12-12-tO5j0QdD.js di bundle index-BbOwDEg5.js berisi H1, tabel, Riset & Insight (halaman /trending live OK); layer-3 trending-index.json saat verifikasi masih 2026-12-11 — menunggu regen berjadwal report-auto-commit.sh di orangepi (pola lag normal), mohon jalankan bila mentok >1 hari | report: docs/trending/2026-12-12.md
 
