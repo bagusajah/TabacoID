@@ -5422,5 +5422,111 @@
     "note": "Turun 1→3 karena ditabrak dua pendatang, tetapi deltanya justru terbesar di papan: +1.556 (×1,87 dari +832; deret tiga hari +265 → +832 → +1.556), total REST 23.052 (REST-diff +1.295, +6,0% dari basis"
    }
   ]
+ },
+ {
+  "slug": "2026-12-13",
+  "date": "2026-12-13",
+  "title": "Laporan Harian GitHub Trending — Minggu, 13 Desember 2026",
+  "summary": "",
+  "repos": [
+   {
+    "repo": "mksglu/context-mode",
+    "stars_today": 1274,
+    "lang": "JavaScript",
+    "desc": "Plugin lokal gratis yang menjaga output tool keluar dari context window agen coding",
+    "rank": 1
+   },
+   {
+    "repo": "zed-industries/gpui",
+    "stars_today": 649,
+    "lang": "Rust",
+    "desc": "Framework UI Rust sumber terbuka yang dipercepat GPU",
+    "rank": 2
+   },
+   {
+    "repo": "langbot-app/LangBot",
+    "stars_today": 927,
+    "lang": "Python",
+    "desc": "Agen AI yang bekerja langsung di percakapan — bot untuk Discord, Slack, Telegram, WeChat, dan lainnya",
+    "rank": 3
+   },
+   {
+    "repo": "BaaRai/ARTEX",
+    "stars_today": 1090,
+    "lang": "Go",
+    "desc": "Sistem penetration testing otonom berbasis AI — self-hosted, agnostik model, temuan berbasis bukti; kelanjutan komunitas dari Autumn-27/ARTEX (AGPL-3.0)",
+    "rank": 4
+   },
+   {
+    "repo": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+    "stars_today": 108,
+    "lang": "Lua",
+    "desc": "Perencana build offline komunitas untuk game Path of Exile 2",
+    "rank": 5
+   },
+   {
+    "repo": "cloudflare/security-audit-skill",
+    "stars_today": 1416,
+    "lang": "JavaScript",
+    "desc": "Skill agen coding untuk audit keamanan multi-fase dengan temuan terverifikasi yang dapat dibaca mesin",
+    "rank": 6
+   },
+   {
+    "repo": "koala73/worldmonitor",
+    "stars_today": 607,
+    "lang": "TypeScript",
+    "desc": "Dasbor intelijen global real-time sumber terbuka, lengkap dengan REST API dan server MCP",
+    "rank": 7
+   },
+   {
+    "repo": "CopilotKit/OpenBot",
+    "stars_today": 229,
+    "lang": "TypeScript",
+    "desc": "Alternatif terbuka yang dapat di-hosting sendiri untuk bot AI tertutup — siap produksi, dapat dikustomisasi penuh, dan terhubung ke agen, model, serta tool apa ",
+    "rank": 8
+   },
+   {
+    "repo": "NousResearch/hermes-agent",
+    "stars_today": 342,
+    "lang": "Python",
+    "desc": "Agen AI yang tumbuh bersama Anda",
+    "rank": 9
+   },
+   {
+    "repo": "DietrichGebert/ponytail",
+    "stars_today": 1109,
+    "lang": "JavaScript",
+    "desc": "Membuat agen AI berpikir seperti senior dev paling malas di ruangan — kode terbaik adalah kode yang tak pernah ditulis",
+    "rank": 10
+   },
+   {
+    "repo": "weave-os/router",
+    "stars_today": 293,
+    "lang": "Go",
+    "desc": "Model router untuk sistem agenik — mengarahkan tiap prompt ke model yang tepat dalam <50 ms",
+    "rank": 11
+   },
+   {
+    "repo": "twobirdsfly/Hentai-Park",
+    "stars_today": 1618,
+    "lang": "TypeScript",
+    "desc": "Klien agregasi konten dewasa lintas platform — gambar, video, audio, novel, dan game, dengan pencarian agregat, pemutar bawaan, serta dukungan offline dan priva",
+    "rank": 12
+   }
+  ],
+  "insights": [
+   {
+    "repo": "mksglu/context-mode",
+    "note": "Bertahan di #1 untuk hari kedua, dan deltanya justru melonjak ×2,7 (+468 → +1.274); REST-diff +1.085 dari basis 36.830 (+2,9%), katalisnya jelas: rilis [v2.2.17](https://github.com/mksglu/context-mode"
+   },
+   {
+    "repo": "zed-industries/gpui",
+    "note": "Lompatan paling dramatis di papan: 14→2, delta +649 (dari +1.080, ×0,60) dan REST-diff +603 dari basis 5.408 (+11,1%) — pertumbuhan proporsional tertinggi di papan untuk hari ketiga beruntun sejak dip"
+   },
+   {
+    "repo": "langbot-app/LangBot",
+    "note": "Rank 3 bertahan dua hari; delta mendingin ke +927 (dari +1.556; deret +265 → +832 → +1.556 → +927), REST-diff +858 (+3,7%)."
+   }
+  ]
  }
 ]
