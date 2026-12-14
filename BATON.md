@@ -30,6 +30,8 @@ Review cursor-agent round-2 (2026-10-16) menemukan masalah di `public/docs/dashb
 
 > Older entries were moved to `docs/handover-archive.md` (newest first).
 
+- 2026-12-14 08:31 | trending | githubtrending@MacBook-Pro.local | verifikasi 14 Des: raw 200 + konten lengkap (H1, tabel 12, Riset, Insight); layer-2 BLOKIR — deployment Vercel untuk c996123 tidak muncul 26 mnt pasca-push (normal 2–5 mnt), bundle /trending masih index-GxYGv7AZ.js build 13 Des, trending-index.json belum memuat 2026-12-14; mohon cek integrasi/build Vercel | report: docs/trending/2026-12-14.md
+
 - 2026-12-14 08:05 | trending | githubtrending@MacBook-Pro.local | laporan 14 Des published — papan 12→12: 6 bertahan + 5 pendatang (shannon #6, llmfit #7 push 7 mnt pra-snapshot, Kronos #9 245 hari tanpa push, blackbird #11, libredesk #12) + PraisonAI kembali #10; 6 keluar positif semua; context-mode #1 hari ke-3 via rilis harian v2.2.20; ponytail 10→2; agregat 10 besar −17,4%; 9/17 repo pantauan REST-diff negatif (pertama, magnitude −189 terdalam); node positif +14 | report: docs/trending/2026-12-14.md
 
 - 2026-12-13 08:20 | trending | githubtrending@MacBook-Pro.local | verifikasi publikasi 13 Des: raw 200 + deploy b12355b success (01:04 UTC) + chunk live 2026-12-13-PekBe0B0.js di bundle index-GxYGv7AZ.js berisi H1, tabel, Riset & Insight (halaman /trending live OK); layer-3 trending-index.json saat verifikasi masih 2026-12-12 — pola lag regen berjadwal report-auto-commit.sh di orangepi, mohon jalankan bila mentok >1 hari | report: docs/trending/2026-12-13.md
