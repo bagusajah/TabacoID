@@ -5528,5 +5528,111 @@
     "note": "Rank 3 bertahan dua hari; delta mendingin ke +927 (dari +1.556; deret +265 → +832 → +1.556 → +927), REST-diff +858 (+3,7%)."
    }
   ]
+ },
+ {
+  "slug": "2026-12-14",
+  "date": "2026-12-14",
+  "title": "Laporan Harian GitHub Trending — Senin, 14 Desember 2026",
+  "summary": "",
+  "repos": [
+   {
+    "repo": "mksglu/context-mode",
+    "stars_today": 1059,
+    "lang": "JavaScript",
+    "desc": "Plugin lokal gratis yang menjaga output tool keluar dari context window agen coding",
+    "rank": 1
+   },
+   {
+    "repo": "DietrichGebert/ponytail",
+    "stars_today": 1316,
+    "lang": "JavaScript",
+    "desc": "Membuat agen AI berpikir seperti senior dev paling malas di ruangan — kode terbaik adalah kode yang tak pernah ditulis",
+    "rank": 2
+   },
+   {
+    "repo": "cloudflare/security-audit-skill",
+    "stars_today": 820,
+    "lang": "JavaScript",
+    "desc": "Skill agen coding untuk audit keamanan multi-fase dengan temuan terverifikasi yang dapat dibaca mesin",
+    "rank": 3
+   },
+   {
+    "repo": "twobirdsfly/Hentai-Park",
+    "stars_today": 1646,
+    "lang": "TypeScript",
+    "desc": "Klien agregasi konten dewasa lintas platform — gambar, video, audio, novel, dan game, dengan pencarian agregat, pemutar bawaan, serta dukungan offline dan priva",
+    "rank": 4
+   },
+   {
+    "repo": "koala73/worldmonitor",
+    "stars_today": 604,
+    "lang": "TypeScript",
+    "desc": "Dasbor intelijen global real-time sumber terbuka, lengkap dengan REST API dan server MCP",
+    "rank": 5
+   },
+   {
+    "repo": "KeygraphHQ/shannon",
+    "stars_today": 83,
+    "lang": "TypeScript",
+    "desc": "Pentester AI untuk aplikasi web dan API — menganalisis kode sumber, mengidentifikasi vektor serangan, dan mengeksekusi exploit nyata untuk membuktikan kerentana",
+    "rank": 6
+   },
+   {
+    "repo": "AlexsJones/llmfit",
+    "stars_today": 202,
+    "lang": "Rust",
+    "desc": "Ratusan model dan provider dalam satu perintah untuk menemukan apa yang sanggup dijalankan di perangkat keras Anda",
+    "rank": 7
+   },
+   {
+    "repo": "NousResearch/hermes-agent",
+    "stars_today": 576,
+    "lang": "Python",
+    "desc": "Agen AI yang tumbuh bersama Anda",
+    "rank": 8
+   },
+   {
+    "repo": "shiyu-coder/Kronos",
+    "stars_today": 67,
+    "lang": "Python",
+    "desc": "Model fondasi untuk bahasa pasar keuangan — prediksi K-line open-source",
+    "rank": 9
+   },
+   {
+    "repo": "MervinPraison/PraisonAI",
+    "stars_today": 31,
+    "lang": "Python",
+    "desc": "Framework agen Python sumber terbuka yang berjalan penuh secara offline untuk tim dengan regulasi ketat",
+    "rank": 10
+   },
+   {
+    "repo": "antoniaci/blackbird",
+    "stars_today": 67,
+    "lang": "Python",
+    "desc": "Tool OSINT untuk mencari akun berdasarkan username dan email di jejaring sosial",
+    "rank": 11
+   },
+   {
+    "repo": "abhinavxd/libredesk",
+    "stars_today": 134,
+    "lang": "Go",
+    "desc": "Meja dukungan pelanggan open-source self-hosted dalam satu binary — alternatif ringan untuk Intercom, Zendesk, dan Chatwoot",
+    "rank": 12
+   }
+  ],
+  "insights": [
+   {
+    "repo": "mksglu/context-mode",
+    "note": "Hari ketiga di #1; delta +1.059 (×0,83 dari +1.274) dan REST-diff +1.158 dari basis 37.915 (+3,1%)."
+   },
+   {
+    "repo": "DietrichGebert/ponytail",
+    "note": "Lompatan rank terbesar papan: 10→2, delta +1.316 (×1,19 dari +1.109; deret +643 → +1.109 → +1.316), REST-diff +1.343 dari 210.625 (+0,6%)."
+   },
+   {
+    "repo": "cloudflare/security-audit-skill",
+    "note": "Naik 6→3 justru saat pendinginan: delta +820 (×0,58 dari +1.416), REST-diff +730 dari 86.308."
+   }
+  ]
  }
 ]
