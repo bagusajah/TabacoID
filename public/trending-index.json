@@ -5634,5 +5634,118 @@
     "note": "Naik 6→3 justru saat pendinginan: delta +820 (×0,58 dari +1.416), REST-diff +730 dari 86.308."
    }
   ]
+ },
+ {
+  "slug": "2026-12-15",
+  "date": "2026-12-15",
+  "title": "Laporan Harian GitHub Trending — Selasa, 15 Desember 2026",
+  "summary": "",
+  "repos": [
+   {
+    "repo": "heygen-com/hyperframes",
+    "stars_today": 1514,
+    "lang": "TypeScript",
+    "desc": "Editor video AI open-source dari HeyGen — sunting rekaman sendiri atau buat video baru bersama Claude Code/Codex; tulis HTML, render MP4",
+    "rank": 1
+   },
+   {
+    "repo": "mksglu/context-mode",
+    "stars_today": 1527,
+    "lang": "JavaScript",
+    "desc": "Plugin lokal gratis yang menjaga output tool keluar dari context window agen coding",
+    "rank": 2
+   },
+   {
+    "repo": "abhinavxd/libredesk",
+    "stars_today": 768,
+    "lang": "Go",
+    "desc": "Meja dukungan pelanggan open-source self-hosted dalam satu binary — alternatif ringan untuk Intercom, Zendesk, dan Chatwoot",
+    "rank": 3
+   },
+   {
+    "repo": "horizon-rust/horizon",
+    "stars_today": 85,
+    "lang": "Rust",
+    "desc": "Minecraft 26.3 ditulis ulang dalam Rust",
+    "rank": 4
+   },
+   {
+    "repo": "openai/skills",
+    "stars_today": 95,
+    "lang": "Python",
+    "desc": "Katalog skill untuk Codex",
+    "rank": 5
+   },
+   {
+    "repo": "Alishahryar1/free-claude-code",
+    "stars_today": 496,
+    "lang": "Python",
+    "desc": "Pakai Claude Code, Codex, Antigravity, dan banyak harness lain secara gratis lewat terminal, aplikasi, IDE, atau ponsel",
+    "rank": 6
+   },
+   {
+    "repo": "twobirdsfly/Hentai-Park",
+    "stars_today": 3377,
+    "lang": "TypeScript",
+    "desc": "Klien agregasi konten dewasa lintas platform — gambar, video, audio, novel, dan game, dengan pencarian agregat, pemutar bawaan, serta dukungan offline dan priva",
+    "rank": 7
+   },
+   {
+    "repo": "AlexsJones/llmfit",
+    "stars_today": 547,
+    "lang": "Rust",
+    "desc": "Ratusan model dan provider dalam satu perintah untuk menemukan apa yang sanggup dijalankan di perangkat keras Anda",
+    "rank": 8
+   },
+   {
+    "repo": "KeygraphHQ/shannon",
+    "stars_today": 673,
+    "lang": "TypeScript",
+    "desc": "Pentester AI untuk aplikasi web dan API — menganalisis kode sumber, mengidentifikasi vektor serangan, dan mengeksekusi exploit nyata untuk membuktikan kerentana",
+    "rank": 9
+   },
+   {
+    "repo": "NousResearch/hermes-agent",
+    "stars_today": 671,
+    "lang": "Python",
+    "desc": "Agen AI yang tumbuh bersama Anda",
+    "rank": 10
+   },
+   {
+    "repo": "qbittorrent/qBittorrent",
+    "stars_today": 45,
+    "lang": "C++",
+    "desc": "Klien BitTorrent qBittorrent",
+    "rank": 11
+   },
+   {
+    "repo": "openai/openai-cookbook",
+    "stars_today": 61,
+    "lang": "Jupyter Notebook",
+    "desc": "Contoh dan panduan untuk menggunakan OpenAI API",
+    "rank": 12
+   },
+   {
+    "repo": "Genymobile/scrcpy",
+    "stars_today": 174,
+    "lang": "C",
+    "desc": "Menampilkan dan mengendalikan perangkat Android dari komputer",
+    "rank": 13
+   }
+  ],
+  "insights": [
+   {
+    "repo": "heygen-com/hyperframes",
+    "note": "Debut langsung di puncak: editor video AI open-source dari HeyGen yang menyunting rekaman sendiri atau membuat video baru bersama Claude Code/Codex atau Studio app — tulis HTML, render MP4."
+   },
+   {
+    "repo": "mksglu/context-mode",
+    "note": "Masa tiga hari di #1 berakhir; turun ke #2 tapi deltanya justru memanas ×1,44 (+1.059 → +1.527) dengan REST-diff +1.253 dari basis 39.073 (+3,2%)."
+   },
+   {
+    "repo": "abhinavxd/libredesk",
+    "note": "Lompatan rank terbesar papan: 12→3, delta +768 (×5,7 dari +134) dengan REST-diff +762 — pasangan halaman–REST paling sinkron di papan."
+   }
+  ]
  }
 ]
