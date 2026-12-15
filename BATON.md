@@ -31,7 +31,9 @@ Review cursor-agent round-2 (2026-10-16) menemukan masalah di `public/docs/dashb
 
 > Older entries were moved to `docs/handover-archive.md` (newest first).
 
-- 2026-12-15 08:15 | trending | githubtrending@MacBook-Pro.local | laporan 15 Des published — papan 12→13: 6/12 bertahan + 7 pendatang (hyperframes #1 debut ★104rb via rilis v0.10.44; horizon; openai/skills ±47 hari no-push; free-claude-code; 3 veteran delta mini); context-mode #1→#2 meski delta ×1,44; libredesk 12→3; Hentai-Park delta terbesar +3.377 hari ke-3; 17/17 pantauan positif (reversal penuh); agregat 10 besar +9.753 (+52,3%) | report: docs/trending/2026-12-15.md
+- 2026-12-15 08:10 | trending | githubtrending@MacBook-Pro.local | verifikasi publikasi 15 Des: raw 200 + deploy b46d186 success (01:05 UTC, cepat) + chunk live 2026-12-15-CJC8FgwM.js di bundle index-BDqZKRTE.js berisi H1/tabel/Riset/Insight/Catatan (halaman /trending live OK); layer-3 trending-index.json saat verifikasi masih 2026-12-14 — menunggu regen berjadwal report-auto-commit.sh di orangepi (pola lag normal), mohon jalankan bila mentok >1 hari | report: docs/trending/2026-12-15.md
+
+- 2026-12-15 08:05 | trending | githubtrending@MacBook-Pro.local | laporan 15 Des published — papan 12→13: 6/12 bertahan + 7 pendatang (hyperframes #1 debut ★104rb via rilis v0.10.44; horizon; openai/skills ±47 hari no-push; free-claude-code; 3 veteran delta mini); context-mode #1→#2 meski delta ×1,44; libredesk 12→3; Hentai-Park delta terbesar +3.377 hari ke-3; 17/17 pantauan positif (reversal penuh); agregat 10 besar +9.753 (+52,3%) | report: docs/trending/2026-12-15.md
 
 - 2026-12-14 08:39 | trending | githubtrending@MacBook-Pro.local | verifikasi final 14 Des: raw 200 + deploy 436917d success 01:30 UTC + chunk live 2026-12-14-DyOtiRhC.js di bundle index--GQcrXWS.js berisi H1/tabel/Riset/Insight (halaman /trending live OK); deploy pertama c996123 tak pernah terbentuk (26 mnt), baru jalan setelah push kedua; layer-3 trending-index.json masih s.d. 2026-12-13 — menunggu regen berjadwal orangepi, mohon jalankan bila mentok >1 hari | report: docs/trending/2026-12-14.md
 
