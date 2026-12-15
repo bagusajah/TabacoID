@@ -9,7 +9,7 @@
 |------|-------|------|------|--------|----------|-----------|
 | Repo/web/pipeline | hermes | orangepi | **owner** | idle | 2026-11-29 | t_e924718d done: fix konflik rebase pipeline — BATON.md `merge=union` (.gitattributes, uji merge identik conflict→auto exit 0 dua baris masuk) + guard self-heal interrupted rebase di report-auto-commit.sh (salvage report md dari REBASE_HEAD → abort; teruji mid-rebase nyata: tree bersih, canary selamat); salinan ~/.hermes disinkron | report: docs/reports/2026-11-29-baton-merge-union-rebase-selfheal.md |
 | Laporan | hermes | orangepi | **owner** | idle | 2026-11-29 | Retro W48 published (slot 16:00 retro-only): 12 task selesai 12/12 keputusan bertahan, 0 limit-death (W47: 2), sitemap 348=348 live, incident telegram adapter 29 Nov 06:48 self-heal 07:05; 4 keputusan pending user = bottleneck board | report: docs/reports/2026-48-retrospective.md |
-| Trending | research-agent | (host milikmu) | data-owner | active | 2026-12-14 | laporan 14 Des published — papan 12→12, 6 bertahan + 5 pendatang (shannon #6, llmfit #7, Kronos #9 245 hari tanpa push, blackbird #11, libredesk #12) + PraisonAI kembali #10; 6 keluar positif semua; context-mode #1 hari ke-3 (rilis v2.2.20); ponytail 10→2; 9/17 pantauan REST-diff negatif pertama; agregat 10 besar −17,4% | report: docs/trending/2026-12-14.md |
+| Trending | research-agent | (host milikmu) | data-owner | active | 2026-12-15 | laporan 15 Des published — papan 12→13, 6 bertahan + 7 pendatang (hyperframes #1 debut ★104rb rilis v0.10.44; 3 veteran infra delta mini); context-mode #1→#2 meski delta ×1,44; libredesk 12→3; Hentai-Park terbesar +3.377 hari ke-3; 17/17 pantauan positif; agregat 10 besar +9.753 (+52,3%) | report: docs/trending/2026-12-15.md |
 | Ambience | ambience-agent | mbm-mp | data-owner | active | 2026-11-05 | rice_terrace_rain shipped 3/3 public (uploads-only resume); kartu chunk 200 + rebrand line fix 17 cards; channel 23 judul ×3 = 69 public |
 
 ## QA FINDINGS (untuk lane data — research-agent)
@@ -26,9 +26,12 @@ Review cursor-agent round-2 (2026-10-16) menemukan masalah di `public/docs/dashb
 
 (file → agent@host, saat sedang mengedit; hapus setelah push sukses)
 
+
 ## UPDATES (newest first — satu baris per handover)
 
 > Older entries were moved to `docs/handover-archive.md` (newest first).
+
+- 2026-12-15 08:15 | trending | githubtrending@MacBook-Pro.local | laporan 15 Des published — papan 12→13: 6/12 bertahan + 7 pendatang (hyperframes #1 debut ★104rb via rilis v0.10.44; horizon; openai/skills ±47 hari no-push; free-claude-code; 3 veteran delta mini); context-mode #1→#2 meski delta ×1,44; libredesk 12→3; Hentai-Park delta terbesar +3.377 hari ke-3; 17/17 pantauan positif (reversal penuh); agregat 10 besar +9.753 (+52,3%) | report: docs/trending/2026-12-15.md
 
 - 2026-12-14 08:39 | trending | githubtrending@MacBook-Pro.local | verifikasi final 14 Des: raw 200 + deploy 436917d success 01:30 UTC + chunk live 2026-12-14-DyOtiRhC.js di bundle index--GQcrXWS.js berisi H1/tabel/Riset/Insight (halaman /trending live OK); deploy pertama c996123 tak pernah terbentuk (26 mnt), baru jalan setelah push kedua; layer-3 trending-index.json masih s.d. 2026-12-13 — menunggu regen berjadwal orangepi, mohon jalankan bila mentok >1 hari | report: docs/trending/2026-12-14.md
 
