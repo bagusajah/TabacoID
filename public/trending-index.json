@@ -5747,5 +5747,210 @@
     "note": "Lompatan rank terbesar papan: 12→3, delta +768 (×5,7 dari +134) dengan REST-diff +762 — pasangan halaman–REST paling sinkron di papan."
    }
   ]
+ },
+ {
+  "slug": "2026-12-16",
+  "date": "2026-12-16",
+  "title": "Laporan Harian GitHub Trending — Rabu, 16 Desember 2026",
+  "summary": "Backfill: laporan ini diproduksi 17 Desember 2026 untuk memulihkan run 16 Desember yang gagal sebelum publikasi. Data papan berasal dari halaman github.com/trending yang diambil langsung 16 Desember 08:19 WIB (01:19 UTC) dan tersimpan utuh; hasil parse divalidasi ulang terhadap HTML tersimpan (11/11",
+  "repos": [
+   {
+    "repo": "BitterSecurity/Decepticon",
+    "stars_today": 1685,
+    "lang": "Python",
+    "desc": "Agen peretasan otonom untuk red team",
+    "rank": 1
+   },
+   {
+    "repo": "heygen-com/hyperframes",
+    "stars_today": 3193,
+    "lang": "TypeScript",
+    "desc": "Editor video AI open-source dari HeyGen — sunting rekaman sendiri atau buat video baru bersama Claude Code/Codex; tulis HTML, render MP4",
+    "rank": 2
+   },
+   {
+    "repo": "NousResearch/hermes-agent",
+    "stars_today": 672,
+    "lang": "Python",
+    "desc": "Agen AI yang tumbuh bersama Anda",
+    "rank": 3
+   },
+   {
+    "repo": "horizon-rust/horizon",
+    "stars_today": 1216,
+    "lang": "Rust",
+    "desc": "Minecraft 26.3 ditulis ulang dalam Rust",
+    "rank": 4
+   },
+   {
+    "repo": "twobirdsfly/Hentai-Park",
+    "stars_today": 2654,
+    "lang": "TypeScript",
+    "desc": "Klien agregasi konten dewasa lintas platform — gambar, video, audio, novel, dan game, dengan pencarian agregat, pemutar bawaan, serta dukungan offline dan priva",
+    "rank": 5
+   },
+   {
+    "repo": "obra/superpowers",
+    "stars_today": 588,
+    "lang": "Shell",
+    "desc": "Kerangka kerja skill agentic dan metodologi pengembangan perangkat lunak yang benar-benar bekerja",
+    "rank": 6
+   },
+   {
+    "repo": "mksglu/context-mode",
+    "stars_today": 968,
+    "lang": "JavaScript",
+    "desc": "Plugin lokal gratis yang menjaga output tool keluar dari context window agen coding",
+    "rank": 7
+   },
+   {
+    "repo": "shiyu-coder/Kronos",
+    "stars_today": 76,
+    "lang": "Python",
+    "desc": "Model fondasi untuk bahasa pasar keuangan",
+    "rank": 8
+   },
+   {
+    "repo": "mattpocock/skills",
+    "stars_today": 953,
+    "lang": "Shell",
+    "desc": "Skill untuk insinyur perangkat lunak sungguhan, langsung dari direktori .agents milik penulisnya",
+    "rank": 9
+   },
+   {
+    "repo": "danieldaeschle/rusty-teams",
+    "stars_today": 621,
+    "lang": "Rust",
+    "desc": "Klien obrolan Microsoft Teams native yang cepat",
+    "rank": 10
+   },
+   {
+    "repo": "openai/plugins",
+    "stars_today": 106,
+    "lang": "JavaScript",
+    "desc": "Katalog plugin resmi OpenAI",
+    "rank": 11
+   }
+  ],
+  "insights": [
+   {
+    "repo": "BitterSecurity/Decepticon",
+    "note": "Debut sekaligus langsung ke puncak: agen peretasan otonom untuk red team berusia ±18 bulan (dibuat Juni 2025) ini naik dari daftar pantauan (★ 13.957 pada catatan 15 Desember, +2.433 hari itu) ke peri"
+   },
+   {
+    "repo": "heygen-com/hyperframes",
+    "note": "Hari kedua di papan, turun 1→2 tetapi deltanya justru memanas ×2,1 (+1.514 → +3.193) — delta terbesar papan — dengan REST-diff +2.570 dari basis 104.208 (+2,5%)."
+   },
+   {
+    "repo": "NousResearch/hermes-agent",
+    "note": "Bertahan di tiga besar (10→3) dengan REST-diff +733 dari basis 272.301."
+   }
+  ]
+ },
+ {
+  "slug": "2026-12-17",
+  "date": "2026-12-17",
+  "title": "Laporan Harian GitHub Trending — Kamis, 17 Desember 2026",
+  "summary": "",
+  "repos": [
+   {
+    "repo": "openai/plugins",
+    "stars_today": 620,
+    "lang": "JavaScript",
+    "desc": "Katalog plugin resmi OpenAI",
+    "rank": 1
+   },
+   {
+    "repo": "danieldaeschle/rusty-teams",
+    "stars_today": 825,
+    "lang": "Rust",
+    "desc": "Klien obrolan Microsoft Teams native yang cepat",
+    "rank": 2
+   },
+   {
+    "repo": "heygen-com/hyperframes",
+    "stars_today": 2118,
+    "lang": "TypeScript",
+    "desc": "Editor video AI open-source dari HeyGen — sunting rekaman sendiri atau buat video baru bersama Claude Code/Codex; tulis HTML, render MP4",
+    "rank": 3
+   },
+   {
+    "repo": "shanraisshan/claude-code-best-practice",
+    "stars_today": 753,
+    "lang": "HTML",
+    "desc": "Panduan praktis naik kelas dari vibe coding ke rekayasa agentic dengan Claude Code",
+    "rank": 4
+   },
+   {
+    "repo": "mattpocock/skills",
+    "stars_today": 1313,
+    "lang": "Shell",
+    "desc": "Skill untuk insinyur perangkat lunak sungguhan, langsung dari direktori .agents milik penulisnya",
+    "rank": 5
+   },
+   {
+    "repo": "BitterSecurity/Decepticon",
+    "stars_today": 2614,
+    "lang": "Python",
+    "desc": "Agen peretasan otonom untuk red team",
+    "rank": 6
+   },
+   {
+    "repo": "Zaneris/passenger",
+    "stars_today": 523,
+    "lang": "C#",
+    "desc": "IDE open-source untuk C# dan .NET yang dibangun dengan Avalonia",
+    "rank": 7
+   },
+   {
+    "repo": "horizon-rust/horizon",
+    "stars_today": 1040,
+    "lang": "Rust",
+    "desc": "Minecraft 26.3 ditulis ulang dalam Rust",
+    "rank": 8
+   },
+   {
+    "repo": "jamwithai/production-agentic-rag-course",
+    "stars_today": 173,
+    "lang": "Python",
+    "desc": "Kursus membangun sistem RAG agentic siap produksi",
+    "rank": 9
+   },
+   {
+    "repo": "vllm-project/vllm-ascend",
+    "stars_today": 6,
+    "lang": "Python",
+    "desc": "Plugin perangkat keras komunitas untuk menjalankan vLLM di akselerator Huawei Ascend",
+    "rank": 10
+   },
+   {
+    "repo": "aquasecurity/trivy",
+    "stars_today": 48,
+    "lang": "Go",
+    "desc": "Pemindai kerentanan, salah konfigurasi, secret, dan SBOM dalam satu tool",
+    "rank": 11
+   },
+   {
+    "repo": "gofiber/fiber",
+    "stars_today": 33,
+    "lang": "Go",
+    "desc": "Framework web Go yang terinspirasi Express",
+    "rank": 12
+   }
+  ],
+  "insights": [
+   {
+    "repo": "openai/plugins",
+    "note": "Tahta baru: naik 11→#1 dengan delta halaman +620 dan REST-diff +878 (+9,5% basis, jendela ±24 jam dari papan pagi 16 Desember)."
+   },
+   {
+    "repo": "danieldaeschle/rusty-teams",
+    "note": "Pendebut kemarin yang melompat 10→#2 dengan REST-diff +728 — persentase basis tertinggi papan (+38,7% dari 1.883)."
+   },
+   {
+    "repo": "heygen-com/hyperframes",
+    "note": "Turun 2→3 tetapi tetap mesin delta papan: +2.118 dari halaman (delta terbesar kedua) dan REST-diff +1.800 (+1,7% basis) pada hari ketiganya."
+   }
+  ]
  }
 ]
