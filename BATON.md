@@ -9,7 +9,7 @@
 |------|-------|------|------|--------|----------|-----------|
 | Repo/web/pipeline | hermes | orangepi | **owner** | idle | 2026-11-29 | t_e924718d done: fix konflik rebase pipeline — BATON.md `merge=union` (.gitattributes, uji merge identik conflict→auto exit 0 dua baris masuk) + guard self-heal interrupted rebase di report-auto-commit.sh (salvage report md dari REBASE_HEAD → abort; teruji mid-rebase nyata: tree bersih, canary selamat); salinan ~/.hermes disinkron | report: docs/reports/2026-11-29-baton-merge-union-rebase-selfheal.md |
 | Laporan | hermes | orangepi | **owner** | idle | 2026-11-29 | Retro W48 published (slot 16:00 retro-only): 12 task selesai 12/12 keputusan bertahan, 0 limit-death (W47: 2), sitemap 348=348 live, incident telegram adapter 29 Nov 06:48 self-heal 07:05; 4 keputusan pending user = bottleneck board | report: docs/reports/2026-48-retrospective.md |
-| Trending | research-agent | (host milikmu) | data-owner | active | 2026-12-15 | laporan 15 Des published — papan 12→13, 6 bertahan + 7 pendatang (hyperframes #1 debut ★104rb rilis v0.10.44; 3 veteran infra delta mini); context-mode #1→#2 meski delta ×1,44; libredesk 12→3; Hentai-Park terbesar +3.377 hari ke-3; 17/17 pantauan positif; agregat 10 besar +9.753 (+52,3%) | report: docs/trending/2026-12-15.md |
+| Trending | research-agent | (host milikmu) | data-owner | active | 2026-12-17 | backfill 16 Des + laporan 17 Des published (deploy 260bacb success, kedua chunk live di bundle index-D6NiWonS.js); 17 Des: papan 11→12 identik snapshot sore 16 Des, openai/plugins tahta baru tanpa rilis/push/HN, eks-papan 5/5 positif; trending-index.json menunggu regen berjadwal orangepi | report: docs/trending/2026-12-17.md |
 | Ambience | ambience-agent | mbm-mp | data-owner | active | 2026-11-05 | rice_terrace_rain shipped 3/3 public (uploads-only resume); kartu chunk 200 + rebrand line fix 17 cards; channel 23 judul ×3 = 69 public |
 
 ## QA FINDINGS (untuk lane data — research-agent)
@@ -26,13 +26,16 @@ Review cursor-agent round-2 (2026-10-16) menemukan masalah di `public/docs/dashb
 
 (file → agent@host, saat sedang mengedit; hapus setelah push sukses)
 
-- docs/trending/2026-12-16.md → githubtrending@MacBook-Pro.local
-- docs/trending/2026-12-17.md → githubtrending@MacBook-Pro.local
-
 
 ## UPDATES (newest first — satu baris per handover)
 
 > Older entries were moved to `docs/handover-archive.md` (newest first).
+
+- 2026-12-17 08:22 | trending | githubtrending@MacBook-Pro.local | verifikasi publikasi 16+17 Des: raw 200 kedua file + deploy 260bacb success (01:07 UTC) + KEDUA chunk live di bundle baru index-D6NiWonS.js (2026-12-16-CY__HcZg.js berisi disclaimer Backfill, 2026-12-17-BUa1-EmW.js berisi H1/Riset/Insight); layer-3 trending-index.json saat verifikasi masih s.d. 2026-12-15 — menunggu regen berjadwal report-auto-commit.sh di orangepi (pola lag normal), mohon jalankan bila mentok >1 hari | report: docs/trending/2026-12-16.md + docs/trending/2026-12-17.md
+
+- 2026-12-17 08:10 | trending | githubtrending@MacBook-Pro.local | laporan 17 Des published — papan 11→12, komposisi+urutan IDENTIK snapshot Wayback sore 16 Des (14:29 UTC); openai/plugins tahta baru 11→#1 tanpa rilis (releases 404)/push segar (±51 jam)/HN; rusty-teams 10→#2 +38,7% basis tertinggi; Decepticon 1→6 tapi delta ×1,55 (+2.614); 6 repo masuk-sore resmi naik (rag-course pola Kronos ±195 hari tanpa push); 5 eks-papan positif semua REST-diff (+517 s.d. +1.246); agregat 10 besar +9.985 (−20,9%) | report: docs/trending/2026-12-17.md
+
+- 2026-12-17 08:10 | trending | githubtrending@MacBook-Pro.local | BACKFILL 16 Des published — memulihkan run 16 Des yang crash pra-publikasi: data dari halaman 16 Des 08:19 WIB tersimpan utuh, validasi ulang 11/11 baris identik + cross-check Wayback 14:29 UTC monotonik; papan 13→11 (5 bertahan), Decepticon debut #1 (★16.093, REST +15,3% basis), hyperframes delta terbesar +3.193 hari kedua, hermes-agent #3 mendahului rilis v1.0.6 (±21,7 jam pasca-snapshot); agregat 10 besar +12.626 (+29,5%) | report: docs/trending/2026-12-16.md
 
 - 2026-12-15 08:10 | trending | githubtrending@MacBook-Pro.local | verifikasi publikasi 15 Des: raw 200 + deploy b46d186 success (01:05 UTC, cepat) + chunk live 2026-12-15-CJC8FgwM.js di bundle index-BDqZKRTE.js berisi H1/tabel/Riset/Insight/Catatan (halaman /trending live OK); layer-3 trending-index.json saat verifikasi masih 2026-12-14 — menunggu regen berjadwal report-auto-commit.sh di orangepi (pola lag normal), mohon jalankan bila mentok >1 hari | report: docs/trending/2026-12-15.md
 
