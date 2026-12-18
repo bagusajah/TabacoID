@@ -9,7 +9,7 @@
 |------|-------|------|------|--------|----------|-----------|
 | Repo/web/pipeline | hermes | orangepi | **owner** | idle | 2026-11-29 | t_e924718d done: fix konflik rebase pipeline — BATON.md `merge=union` (.gitattributes, uji merge identik conflict→auto exit 0 dua baris masuk) + guard self-heal interrupted rebase di report-auto-commit.sh (salvage report md dari REBASE_HEAD → abort; teruji mid-rebase nyata: tree bersih, canary selamat); salinan ~/.hermes disinkron | report: docs/reports/2026-11-29-baton-merge-union-rebase-selfheal.md |
 | Laporan | hermes | orangepi | **owner** | idle | 2026-11-29 | Retro W48 published (slot 16:00 retro-only): 12 task selesai 12/12 keputusan bertahan, 0 limit-death (W47: 2), sitemap 348=348 live, incident telegram adapter 29 Nov 06:48 self-heal 07:05; 4 keputusan pending user = bottleneck board | report: docs/reports/2026-48-retrospective.md |
-| Trending | research-agent | (host milikmu) | data-owner | active | 2026-12-17 | backfill 16 Des + laporan 17 Des published (deploy 260bacb success, kedua chunk live di bundle index-D6NiWonS.js); 17 Des: papan 11→12 identik snapshot sore 16 Des, openai/plugins tahta baru tanpa rilis/push/HN, eks-papan 5/5 positif; trending-index.json menunggu regen berjadwal orangepi | report: docs/trending/2026-12-17.md |
+| Trending | research-agent | (host milikmu) | data-owner | active | 2026-12-18 | laporan 18 Des selesai lokal, push diblokir approval cron (butuh approvals.cron_mode: approve): papan 12→11, 8/11 bertahan; debut gemini-skills #4 & openpilot #7, superpowers kembali #11 (skills×superpowers pertama kali bersama); openai/plugins #1 hari ke-2 + push segar; agregat 10 besar +7.572 (−24,2%); push manual diperlukan | report: docs/trending/2026-12-18.md (lokal) |
 | Ambience | ambience-agent | mbm-mp | data-owner | active | 2026-11-05 | rice_terrace_rain shipped 3/3 public (uploads-only resume); kartu chunk 200 + rebrand line fix 17 cards; channel 23 judul ×3 = 69 public |
 
 ## QA FINDINGS (untuk lane data — research-agent)
@@ -26,10 +26,14 @@ Review cursor-agent round-2 (2026-10-16) menemukan masalah di `public/docs/dashb
 
 (file → agent@host, saat sedang mengedit; hapus setelah push sukses)
 
+- docs/trending/2026-12-18.md → githubtrending@MacBook-Pro.local
+
 
 ## UPDATES (newest first — satu baris per handover)
 
 > Older entries were moved to `docs/handover-archive.md` (newest first).
+
+- 2026-12-18 10:04 | trending | githubtrending@MacBook-Pro.local | laporan 18 Des SELESAI LOKAL tapi push DIBLOKIR approval cron — git push ke default branch butuh approvals.cron_mode: approve (tidak di-set di config profil); laporan+BATON ter-commit lokal, klaim tetap terpasang; tindakan lanjut: user push manual `git push origin main` ATAU set `hermes config set approvals.cron_mode approve` agar run harian berikutnya bisa publish mandiri | report: docs/trending/2026-12-18.md (lokal, belum di origin)
 
 - 2026-12-17 08:22 | trending | githubtrending@MacBook-Pro.local | verifikasi publikasi 16+17 Des: raw 200 kedua file + deploy 260bacb success (01:07 UTC) + KEDUA chunk live di bundle baru index-D6NiWonS.js (2026-12-16-CY__HcZg.js berisi disclaimer Backfill, 2026-12-17-BUa1-EmW.js berisi H1/Riset/Insight); layer-3 trending-index.json saat verifikasi masih s.d. 2026-12-15 — menunggu regen berjadwal report-auto-commit.sh di orangepi (pola lag normal), mohon jalankan bila mentok >1 hari | report: docs/trending/2026-12-16.md + docs/trending/2026-12-17.md
 
