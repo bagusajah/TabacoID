@@ -106,45 +106,48 @@ export default function WorkflowPage() {
 /* --- SVG diagrams: native, no libs --- */
 
 function CycleDiagram() {
-  // N nodes in a ring around a central Backlog node
-  const cx = 400, cy = 250, r = 165
-  const nodes = cycle.map((c, i) => {
-    const angle = -Math.PI / 2 + (2 * Math.PI * i) / cycle.length
-    return { ...c, x: cx + r * 1.15 * Math.sin(angle), y: cy - r * Math.cos(angle) }
-  })
+  const labels = useT()
+  // Three cron nodes around the backlog; clockwise arrows; badge mirrors the paused state.
+  const nodes = [
+    { ...cycle[0], x: 400, y: 92 },   // Daily Focus — top
+    { ...cycle[1], x: 655, y: 350 },  // CICD Builder — bottom right
+    { ...cycle[2], x: 145, y: 350 },  // Auto-Publish — bottom left
+  ]
 
   return (
-    <svg viewBox="0 0 800 500" className="mx-auto w-full" role="img" aria-label="Engineering cycle topology">
-      {/* Arrows between nodes (clockwise) */}
+    <svg viewBox="0 0 800 470" className="mx-auto w-full" role="img" aria-label="Engineering cycle topology">
       <defs>
         <marker id="arrowhead" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
           <polygon points="0 0, 8 3, 0 6" fill="#cbd5e1" />
         </marker>
       </defs>
 
-      {/* Center node: Backlog */}
-      <ellipse cx={cx} cy={cy} rx="75" ry="40" fill="#0f172a" stroke="#1e293b" strokeWidth="2" />
-      <text x={cx} y={cy - 4} textAnchor="middle" fill="white" fontSize="13" fontWeight="600">Backlog</text>
-      <text x={cx} y={cy + 14} textAnchor="middle" fill="#94a3b8" fontSize="10">ROADMAP · priority order</text>
-
-      {/* Connectors center → each node */}
+      {/* Dashed spokes center → nodes (ends hidden by node shapes) */}
       {nodes.map((n) => (
-        <line key={`c-${n.phase}`} x1={cx} y1={cy} x2={n.x} y2={n.y}
+        <line key={`c-${n.phase}`} x1={400} y1={272} x2={n.x} y2={n.y}
           stroke="#e2e8f0" strokeWidth="1.5" strokeDasharray="4 4" />
       ))}
 
-      {/* Clockwise arrows between nodes */}
-      {nodes.map((n, i) => {
-        const next = nodes[(i + 1) % nodes.length]
-        return <ArrowLine key={`a-${n.phase}`} from={n} to={next} />
-      })}
+      {/* Clockwise arrows: top → right → curve under badge → left → top */}
+      <ArrowLine from={nodes[0]} to={nodes[1]} />
+      <path d="M 655 404 Q 400 500 145 404" fill="none" stroke="#cbd5e1" strokeWidth="2" markerEnd="url(#arrowhead)" />
+      <ArrowLine from={nodes[2]} to={nodes[0]} />
+
+      {/* Center: backlog */}
+      <rect x={295} y={240} width={210} height={64} rx={14} fill="#0f172a" stroke="#1e293b" strokeWidth="2" />
+      <text x={400} y={268} textAnchor="middle" fill="white" fontSize="14" fontWeight="600">Backlog</text>
+      <text x={400} y={289} textAnchor="middle" fill="#94a3b8" fontSize="10">{labels['wf.d.backlog.sub'] || 'ROADMAP · priority order'}</text>
+
+      {/* Paused badge — status mirrors reality */}
+      <rect x={280} y={375} width={240} height={34} rx={17} fill="#fef3c7" stroke="#f59e0b" strokeWidth="1.5" />
+      <text x={400} y={396} textAnchor="middle" fill="#92400e" fontSize="10.5" fontWeight="600">{labels['wf.d.paused'] || 'Cycles paused since 2026-12-11'}</text>
 
       {/* Node bubbles */}
       {nodes.map((n) => (
         <g key={n.phase}>
-          <circle cx={n.x} cy={n.y} r="48" fill="white" stroke={n.color} strokeWidth="2.5" />
-          <text x={n.x} y={n.y - 4} textAnchor="middle" fill="#0f172a" fontSize="11" fontWeight="700">{n.phase}</text>
-          <text x={n.x} y={n.y + 12} textAnchor="middle" fill="#64748b" fontSize="9">{n.schedule}</text>
+          <circle cx={n.x} cy={n.y} r="54" fill="white" stroke={n.color} strokeWidth="2.5" />
+          <text x={n.x} y={n.y - 2} textAnchor="middle" fill="#0f172a" fontSize="11.5" fontWeight="700">{n.phase}</text>
+          <text x={n.x} y={n.y + 16} textAnchor="middle" fill="#64748b" fontSize="9">{n.schedule}</text>
         </g>
       ))}
     </svg>
@@ -156,7 +159,7 @@ function ArrowLine({ from, to }: { from: { x: number; y: number; r?: number }, t
   const dx = to.x - from.x, dy = to.y - from.y
   const len = Math.sqrt(dx * dx + dy * dy)
   const ux = dx / len, uy = dy / len
-  const fromR = 50, toR = 56 // account for circle radius + arrowhead
+  const fromR = 62, toR = 62 // circle radius (54) + arrowhead clearance
   return (
     <line
       x1={from.x + ux * fromR} y1={from.y + uy * fromR}
@@ -175,14 +178,14 @@ function DecisionFlow() {
     { label: labels['wf.s.measure'] || 'Measure', sub: labels['wf.s.measure.sub'] || '≥1 metric', color: '#0d9488' },
     { label: labels['wf.s.report'] || 'Report', sub: labels['wf.s.report.sub'] || 'docs/reports/', color: '#10b981' },
   ]
-  const w = 140, h = 60, gap = 20, startX = 30, y = 60
+  const w = 150, h = 64, gap = 30, startX = 40, y = 40
   const ends = [
-    { label: labels['wf.s.done'] || 'Published', sub: labels['wf.s.done.sub'] || 'auto-push to main', color: '#22c55e', x: 30, y: 200 },
-    { label: labels['wf.s.blocked'] || 'Blocked', sub: labels['wf.s.blocked.sub'] || 'needs human', color: '#f43f5e', x: 190, y: 200 },
+    { label: labels['wf.s.done'] || 'Published', sub: labels['wf.s.done.sub'] || 'auto-push to main', color: '#22c55e', x: 520, y: 172 },
+    { label: labels['wf.s.blocked'] || 'Blocked', sub: labels['wf.s.blocked.sub'] || 'needs human', color: '#f43f5e', x: 690, y: 172 },
   ]
 
   return (
-    <svg viewBox="0 0 880 280" className="mx-auto w-full" role="img" aria-label="Task decision flow">
+    <svg viewBox="0 0 880 240" className="mx-auto w-full" role="img" aria-label="Task decision flow">
       <defs>
         <marker id="arrow2" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
           <polygon points="0 0, 8 3, 0 6" fill="#94a3b8" />
@@ -195,8 +198,8 @@ function DecisionFlow() {
         return (
           <g key={s.label}>
             <rect x={x} y={y} width={w} height={h} rx="10" fill="white" stroke={s.color} strokeWidth="2" />
-            <text x={x + w / 2} y={y + 24} textAnchor="middle" fontSize="13" fontWeight="600" fill="#0f172a">{s.label}</text>
-            <text x={x + w / 2} y={y + 42} textAnchor="middle" fontSize="10" fill="#64748b">{s.sub}</text>
+            <text x={x + w / 2} y={y + 26} textAnchor="middle" fontSize="13" fontWeight="600" fill="#0f172a">{s.label}</text>
+            <text x={x + w / 2} y={y + 46} textAnchor="middle" fontSize="10" fill="#64748b">{s.sub}</text>
             {i < steps.length - 1 && (
               <line x1={x + w} y1={y + h / 2} x2={x + w + gap} y2={y + h / 2}
                 stroke="#94a3b8" strokeWidth="2" markerEnd="url(#arrow2)" />
@@ -205,25 +208,18 @@ function DecisionFlow() {
         )
       })}
 
-      {/* Arrow from report down to decision split */}
-      <line x1={startX + 4 * (w + gap) + w / 2} y1={y + h}
-        x2={startX + 4 * (w + gap) + w / 2} y2={175}
+      {/* Report drops to the outcome split — anchored under the Report box */}
+      <line x1={655} y1={y + h} x2={655} y2={148}
         stroke="#94a3b8" strokeWidth="2" markerEnd="url(#arrow2)" />
-
-      {/* Arrows to outcomes */}
-      <line x1={startX + 4 * (w + gap) + w / 2 - 30} y1={175}
-        x2={ends[0].x + 50} y2={ends[0].y - 5}
-        stroke="#94a3b8" strokeWidth="2" markerEnd="url(#arrow2)" />
-      <line x1={startX + 4 * (w + gap) + w / 2 + 30} y1={175}
-        x2={ends[1].x + 50} y2={ends[1].y - 5}
-        stroke="#94a3b8" strokeWidth="2" markerEnd="url(#arrow2)" />
+      <line x1={655} y1={148} x2={ends[0].x + w / 2} y2={ends[0].y - 4} stroke="#94a3b8" strokeWidth="2" markerEnd="url(#arrow2)" />
+      <line x1={655} y1={148} x2={ends[1].x + w / 2} y2={ends[1].y - 4} stroke="#94a3b8" strokeWidth="2" markerEnd="url(#arrow2)" />
 
       {/* Outcome nodes */}
       {ends.map((e) => (
         <g key={e.label}>
-          <rect x={e.x} y={e.y} width={140} height={50} rx="10" fill={e.color + '15'} stroke={e.color} strokeWidth="2" />
-          <text x={e.x + 70} y={e.y + 22} textAnchor="middle" fontSize="13" fontWeight="700" fill={e.color}>{e.label}</text>
-          <text x={e.x + 70} y={e.y + 38} textAnchor="middle" fontSize="10" fill="#64748b">{e.sub}</text>
+          <rect x={e.x} y={e.y} width={w} height={56} rx="10" fill={e.color + '15'} stroke={e.color} strokeWidth="2" />
+          <text x={e.x + w / 2} y={e.y + 23} textAnchor="middle" fontSize="13" fontWeight="700" fill={e.color}>{e.label}</text>
+          <text x={e.x + w / 2} y={e.y + 41} textAnchor="middle" fontSize="10" fill="#64748b">{e.sub}</text>
         </g>
       ))}
     </svg>
