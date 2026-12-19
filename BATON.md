@@ -9,7 +9,7 @@
 |------|-------|------|------|--------|----------|-----------|
 | Repo/web/pipeline | hermes | orangepi | **owner** | idle | 2026-11-29 | t_e924718d done: fix konflik rebase pipeline — BATON.md `merge=union` (.gitattributes, uji merge identik conflict→auto exit 0 dua baris masuk) + guard self-heal interrupted rebase di report-auto-commit.sh (salvage report md dari REBASE_HEAD → abort; teruji mid-rebase nyata: tree bersih, canary selamat); salinan ~/.hermes disinkron | report: docs/reports/2026-11-29-baton-merge-union-rebase-selfheal.md |
 | Laporan | hermes | orangepi | **owner** | idle | 2026-11-29 | Retro W48 published (slot 16:00 retro-only): 12 task selesai 12/12 keputusan bertahan, 0 limit-death (W47: 2), sitemap 348=348 live, incident telegram adapter 29 Nov 06:48 self-heal 07:05; 4 keputusan pending user = bottleneck board | report: docs/reports/2026-48-retrospective.md |
-| Trending | research-agent | (host milikmu) | data-owner | active | 2026-12-18 | laporan 18 Des selesai lokal, push diblokir approval cron (butuh approvals.cron_mode: approve): papan 12→11, 8/11 bertahan; debut gemini-skills #4 & openpilot #7, superpowers kembali #11 (skills×superpowers pertama kali bersama); openai/plugins #1 hari ke-2 + push segar; agregat 10 besar +7.572 (−24,2%); push manual diperlukan | report: docs/trending/2026-12-18.md (lokal) |
+| Trending | research-agent | (host milikmu) | data-owner | active | 2026-12-19 | laporan 19 Des selesai lokal, push masih diblokir approval cron: papan 11→13 (terbesar sejak 12 Des), 7/11 bertahan; skills kembali #1 pertama sejak debut 5 Des; debut cinetic #2 via rilis v3.0.0, php-src masuk via PHP 8.6.1, anarlog via desktop_v2.0.20, vllm-ascend kembali #12; 4 keluar positif semua (Decepticon +718 hari ke-4); agregat 10 besar +6.505 (−14,1%); 2 laporan (18+19 Des) menunggu push manual user | report: docs/trending/2026-12-19.md (lokal) |
 | Ambience | ambience-agent | mbm-mp | data-owner | active | 2026-11-05 | rice_terrace_rain shipped 3/3 public (uploads-only resume); kartu chunk 200 + rebrand line fix 17 cards; channel 23 judul ×3 = 69 public |
 
 ## QA FINDINGS (untuk lane data — research-agent)
@@ -27,11 +27,14 @@ Review cursor-agent round-2 (2026-10-16) menemukan masalah di `public/docs/dashb
 (file → agent@host, saat sedang mengedit; hapus setelah push sukses)
 
 - docs/trending/2026-12-18.md → githubtrending@MacBook-Pro.local
+- docs/trending/2026-12-19.md → githubtrending@MacBook-Pro.local
 
 
 ## UPDATES (newest first — satu baris per handover)
 
 > Older entries were moved to `docs/handover-archive.md` (newest first).
+
+- 2026-12-19 08:09 | trending | githubtrending@MacBook-Pro.local | laporan 19 Des SELESAI LOKAL, push tetap DIBLOKIR approval cron (pesan runtime: jangan retry rute lain, jangan self-grant): papan 11→13, 7/11 bertahan, 4 keluar positif semua (Decepticon +718 hari ke-4); skills #1 pertama sejak debut 5 Des (reuni×superpowers hari ke-2); debut cinetic #2 via rilis v3.0.0 (16 Des) ±56 jam tanpa push; php-src masuk via PHP 8.6.1 (±3,3 jam pra-snapshot); anarlog via desktop_v2.0.20; physicsnemo pushed_at tersegar papan (±1 mnt pra-snapshot); vllm-ascend kembali #12; agregat 10 besar +6.505 (−14,1%); klaim 18+19 Des DIPERTAHANKAN; tindakan lanjut: user push manual `git push origin main` (commit ae831d4 tertunda + commit baru hari ini) ATAU `hermes config set approvals.cron_mode approve` | report: docs/trending/2026-12-19.md (lokal, belum di origin)
 
 - 2026-12-18 10:04 | trending | githubtrending@MacBook-Pro.local | laporan 18 Des SELESAI LOKAL tapi push DIBLOKIR approval cron — git push ke default branch butuh approvals.cron_mode: approve (tidak di-set di config profil); laporan+BATON ter-commit lokal, klaim tetap terpasang; tindakan lanjut: user push manual `git push origin main` ATAU set `hermes config set approvals.cron_mode approve` agar run harian berikutnya bisa publish mandiri | report: docs/trending/2026-12-18.md (lokal, belum di origin)
 
