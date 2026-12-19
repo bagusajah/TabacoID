@@ -12,6 +12,9 @@ import TrendingPage from '@/pages/Trending'
 import TrendingDashboard from '@/pages/TrendingDashboard'
 import AmbiencePage from '@/pages/Ambience'
 import WorkflowPage from '@/pages/Workflow'
+import PrivacyPage from '@/pages/Privacy'
+import TermsPage from '@/pages/Terms'
+import ZenMindCabinPage from '@/pages/ZenMindCabin'
 
 function ScrollToTop() {
   const { pathname } = useLocation()
@@ -50,6 +53,9 @@ export default function App() {
             <Route element={<AmbiencePage />} path="ambience" />
             <Route element={<WorkflowPage />} path="workflow" />
             <Route element={<AboutPage />} path="about" />
+            <Route element={<ZenMindCabinPage />} path="zenmindcabin" />
+            <Route element={<PrivacyPage />} path="privacy" />
+            <Route element={<TermsPage />} path="terms" />
             <Route element={<NotFoundPage />} path="*" />
           </Route>
         </Route>

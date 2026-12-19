@@ -172,6 +172,17 @@ export default function SiteLayout() {
         <div className="layout-grid border-t border-[var(--border-soft)] py-5 text-sm text-slate-500">
           <p className="text-xs font-medium tracking-wide text-slate-500">TABACO DIGITAL TECHNOLOGY</p>
           <p>{t['footer.copyright'](new Date().getFullYear(), brandName)}</p>
+          <p className="flex flex-wrap gap-4 pt-2">
+            <Link className="transition hover:text-slate-950" to="/zenmindcabin">
+              Zen Mind Cabin
+            </Link>
+            <Link className="transition hover:text-slate-950" to="/privacy">
+              Privacy Policy
+            </Link>
+            <Link className="transition hover:text-slate-950" to="/terms">
+              Terms of Service
+            </Link>
+          </p>
         </div>
       </footer>
     </div>
