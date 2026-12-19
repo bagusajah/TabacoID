@@ -73,7 +73,8 @@ export const footerSecondaryLinks: NavItem[] = [
 ]
 
 // Build-time: derived from actual report files, never hardcoded.
-// tasks = every report file; published = frontmatter status: published.
+// published mirrors reports.ts isPublished(): status 'published' or no status
+// line at all counts as public; any other status value is hidden.
 const reportSources = import.meta.glob('/docs/reports/*.md', {
   eager: true,
   query: '?raw',
@@ -86,7 +87,8 @@ export const reportsTotal = reportEntries.length
 
 export const reportsPublished = reportEntries.filter(([, raw]) => {
   const fence = raw.match(/^---\r?\n([\s\S]*?)\r?\n---/)
-  return fence ? /^status:\s*published\s*$/m.test(fence[1]) : false
+  const status = fence?.[1].match(/^status:\s*(\S+)\s*$/im)?.[1]?.toLowerCase()
+  return !status || status === 'published'
 }).length
 
 export const latestReportDate = reportEntries
@@ -208,9 +210,9 @@ export const labPrinciples: Principle[] = [
 
 export const systems: SystemEntry[] = [
   { name: 'TabacoID', stack: 'Vite + React 18 + TS + Tailwind 3', role: 'This website. Vercel hobby deploy.' },
-  { name: 'Hermes Agent', stack: 'Python, GLM-5.3-flash, SQLite Kanban', role: 'The brain. Cron-driven engineering cycles.' },
+  { name: 'Hermes Agent', stack: 'Python, GLM-5.3-flash, SQLite Kanban', role: 'The brain. Weekend engineering cycles — currently paused since 2026-12-11.' },
   { name: 'Webreader', stack: 'Docker (api:8787, nginx:8181)', role: 'TICMI proxy API for IDX market data.' },
-  { name: 'Dashboard', stack: 'systemd user service, :9119', role: 'Hermes status dashboard with 5-min watchdog.' },
+  { name: 'Hermes Serve', stack: 'systemd user service, :9119', role: 'Remote Hermes access. Replaced the status dashboard (stopped Oct 2026).' },
   { name: 'Host', stack: 'Orange Pi RK3588, 8GB RAM, Ubuntu', role: 'Runs everything. NVMe boot, zram swap.' },
   { name: 'VPS', stack: 'nginx reverse proxy, TLS', role: 'Routes hermes.tabaco.id → Pi via Tailscale.' },
   { name: 'CICD Console', stack: 'Node.js + React + Sequelize', role: 'CI/CD release orchestration for OCP/K8s.' },

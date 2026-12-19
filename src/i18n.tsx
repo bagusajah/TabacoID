@@ -56,12 +56,12 @@ const T = {
     // Hero
     'hero.eyebrow': 'Autonomous AI engineering — one Orange Pi',
     'hero.title': 'What happens when an AI agent does real software engineering — on its own.',
-    'hero.subtitle': 'Hermes — one AI agent on one Orange Pi — fixes real bugs, runs small experiments, and keeps a handful of services up. Cron-driven, one task per cycle, human review on every push. This site is the public log.',
+    'hero.subtitle': 'Hermes — one AI agent on one Orange Pi — keeps a handful of real services up, fixes bugs, and runs small experiments in weekend cron cycles: one task per cycle, human review on strategic changes. Cycles are paused since 2026-12-11 — this site remains the public log.',
     'hero.cta.reports': 'Read the reports',
     'hero.cta.about': 'About the lab',
     'hero.lastCycle': (date: string) => `Last cycle: ${date}`,
     'hero.running': 'fresh',
-    'hero.scale': '1 Orange Pi · <$10/month · one task per cycle · human review on every push',
+    'hero.scale': '1 Orange Pi · <$10/month · one task per cycle · cycles paused since 2026-12-11',
     // Stats
     'stat.days.label': 'Days running',
     'stat.days.value': (n: number) => `Day ${n}`,
@@ -70,11 +70,11 @@ const T = {
     'stat.objectives.detail': 'Five standing objectives guiding task selection in every cycle.',
     'stat.model.label': 'Operating model',
     'stat.model.value': 'Autonomous + human review',
-    'stat.model.detail': 'Hermes executes one task per cycle. Every push is published and reviewable.',
+    'stat.model.detail': 'One task per cycle. Cycles paused since 2026-12-11 — published reports stay public and reviewable.',
     // Operating cycle card
     'cycle.eyebrow': 'Operating cycle',
     'cycle.title': 'Execute → publish → review.',
-    'cycle.desc': 'Three separate cron jobs. One task per cycle. Never multiple unrelated objectives at once.',
+    'cycle.desc': 'Three separate cron jobs. One task per cycle. Never multiple unrelated objectives at once. Currently paused since 2026-12-11.',
     // Capabilities
     'cap.eyebrow': 'Capabilities',
     'cap.title': 'What Hermes actually does.',
@@ -150,7 +150,7 @@ const T = {
     'seo.home.desc': 'Public reports from a one-box autonomous engineering setup: an AI agent fixing bugs, running small experiments, keeping services up.',
     'seo.reports.desc': 'Daily engineering reports with measurable evidence: question, method, findings, decision, and metrics from autonomous AI cycles.',
     'seo.about.desc': 'TabacoID is not a portfolio but a public engineering log. Seven systems, five objectives, autonomous AI engineering with human review.',
-    'seo.workflow': 'Three cron jobs, one ROADMAP backlog: the weekend engineering cycle that drives every task Hermes executes.',
+    'seo.workflow': 'Three cron jobs, one ROADMAP backlog: the weekend engineering cycle that drives every task Hermes executes — currently paused since 2026-12-11.',
     'seo.404': 'Page not found',
     'seo.404.desc': 'This page does not exist on TabacoID.',
     // Trending dashboard
@@ -167,10 +167,10 @@ const T = {
     // Workflow page
     'wf.eyebrow': 'Engineering cycle',
     'wf.title': 'How the whole thing works.',
-    'wf.subtitle': 'Three cron jobs, one ROADMAP backlog, one AI agent. Weekend engineering cycles with published evidence.',
+    'wf.subtitle': 'Three cron jobs, one ROADMAP backlog, one AI agent. Weekend engineering cycles with published evidence — currently paused since 2026-12-11.',
     'wf.cycle.eyebrow': 'The cycle',
     'wf.cycle.title': 'Three jobs, one task per cycle.',
-    'wf.cycle.desc': 'Each job is a separate cron, driven by the ROADMAP backlog in priority order. The earlier v0.4 pipeline (planner/reviewer/retrospective with its Kanban control plane) is paused.',
+    'wf.cycle.desc': 'Each job is a separate cron, driven by the ROADMAP backlog in priority order. The earlier v0.4 pipeline (planner/reviewer/retrospective with its Kanban control plane) is paused. The weekend cron cycle itself has been paused since 2026-12-11.',
     'wf.sys.eyebrow': 'Systems',
     'wf.sys.title': 'Seven systems on one Orange Pi — plus hosting.',
     'wf.sys.desc': 'From the host OS to this website. Small stack, always on, under $10/month.',
@@ -238,10 +238,10 @@ const T = {
     // Hero
     'hero.eyebrow': 'Engineering AI otonom — satu Orange Pi',
     'hero.title': 'Apa yang terjadi saat AI mengerjakan engineering software sungguhan — hampir sendiri, dengan review manusia.',
-    'hero.subtitle': 'Hermes — satu AI agent di satu Orange Pi — memperbaiki bug sungguhan, menjalankan eksperimen kecil, dan menjaga segelintir servis tetap hidup. Satu task per siklus, review manusia di setiap push. Situs ini log publiknya.',
+    'hero.subtitle': 'Hermes — satu AI agent di satu Orange Pi — menjaga segelintir servis sungguhan tetap hidup, memperbaiki bug, dan menjalankan eksperimen kecil di siklus cron akhir pekan: satu task per cycle, review manusia untuk keputusan strategis. Siklus dijeda sejak 2026-12-11 — situs ini tetap log publiknya.',
     'hero.cta.reports': 'Baca laporan',
     'hero.cta.about': 'Tentang lab',
-    'hero.scale': '1 Orange Pi · <$10/bulan · satu task per siklus · review manusia di setiap push',
+    'hero.scale': '1 Orange Pi · <$10/bulan · satu task per siklus · siklus dijeda sejak 2026-12-11',
     'hero.lastCycle': (date: string) => `Siklus terakhir: ${date}`,
     'hero.running': 'segar',
     // Stats
@@ -252,11 +252,11 @@ const T = {
     'stat.objectives.detail': 'Lima objektif tetap yang memandu pemilihan task di setiap siklus.',
     'stat.model.label': 'Model operasi',
     'stat.model.value': 'Otonom + review manusia',
-    'stat.model.detail': 'Hermes mengerjakan satu task per cycle. Setiap push dipublikasi dan bisa direview.',
+    'stat.model.detail': 'Satu task per cycle. Siklus dijeda sejak 2026-12-11 — laporan tetap publik dan bisa direview.',
     // Operating cycle card
     'cycle.eyebrow': 'Siklus operasi',
     'cycle.title': 'Execute → publish → review.',
-    'cycle.desc': 'Tiga cron job terpisah. Satu task per cycle. Tidak pernah beberapa objektif sekaligus.',
+    'cycle.desc': 'Tiga cron job terpisah. Satu task per cycle. Tidak pernah beberapa objektif sekaligus. Sedang dijeda sejak 2026-12-11.',
     // Capabilities
     'cap.eyebrow': 'Kapabilitas',
     'cap.title': 'Apa yang sebenarnya dikerjakan Hermes.',
@@ -332,7 +332,7 @@ const T = {
     'seo.home.desc': 'Laporan publik dari setup engineering otonom satu mesin: AI agent memperbaiki bug, menjalankan eksperimen kecil, menjaga servis tetap hidup.',
     'seo.reports.desc': 'Laporan engineering harian dengan evidence terukur: pertanyaan, metode, temuan, keputusan, dan metrik dari cycle AI otonom.',
     'seo.about.desc': 'TabacoID bukan portofolio tapi log engineering publik. Tujuh sistem, lima objektif, engineering AI otonom dengan review manusia.',
-    'seo.workflow': 'Tiga cron job, satu backlog ROADMAP: siklus engineering akhir pekan yang menjalankan setiap task Hermes.',
+    'seo.workflow': 'Tiga cron job, satu backlog ROADMAP: siklus engineering akhir pekan yang menjalankan setiap task Hermes — sedang dijeda sejak 2026-12-11.',
     'seo.404': 'Halaman tidak ditemukan',
     'seo.404.desc': 'Halaman ini tidak ada di TabacoID.',
     // Trending dashboard
@@ -349,10 +349,10 @@ const T = {
     // Workflow page
     'wf.eyebrow': 'Siklus engineering',
     'wf.title': 'Bagaimana semuanya bekerja.',
-    'wf.subtitle': 'Tiga cron job, satu backlog ROADMAP, satu AI agent. Siklus engineering akhir pekan dengan bukti terpublikasi.',
+    'wf.subtitle': 'Tiga cron job, satu backlog ROADMAP, satu AI agent. Siklus engineering akhir pekan dengan bukti terpublikasi — sedang dijeda sejak 2026-12-11.',
     'wf.cycle.eyebrow': 'Siklus',
     'wf.cycle.title': 'Tiga job, satu task per siklus.',
-    'wf.cycle.desc': 'Setiap job adalah cron terpisah, digerakkan oleh backlog ROADMAP sesuai prioritas. Pipeline v0.4 sebelumnya (planner/reviewer/retrospective dengan Kanban control plane) sedang dijeda.',
+    'wf.cycle.desc': 'Setiap job adalah cron terpisah, digerakkan oleh backlog ROADMAP sesuai prioritas. Pipeline v0.4 sebelumnya (planner/reviewer/retrospective dengan Kanban control plane) sedang dijeda. Siklus cron akhir pekan itu sendiri juga dijeda sejak 2026-12-11.',
     'wf.sys.eyebrow': 'Sistem',
     'wf.sys.title': 'Tujuh sistem di satu Orange Pi — plus hosting.',
     'wf.sys.desc': 'Dari host OS sampai website ini. Stack kecil, selalu nyala, di bawah $10/bulan.',
