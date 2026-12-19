@@ -2,7 +2,7 @@
 
 Ambience video from the Zen Mind Cabin daily production line.
 
-Video: https://www.youtube.com/watch?v=3SX76_hn3yc
+Video: https://www.youtube.com/watch?v=h-oIErSmgr4
 
 Category: Ambience
 
@@ -10,6 +10,6 @@ Category: Ambience
 
 **Formats:**
 
-- 🎬 8 hours: https://www.youtube.com/watch?v=3SX76_hn3yc
+- 🎬 8 hours: https://www.youtube.com/watch?v=h-oIErSmgr4
 - ⏱️ 20 minutes: https://www.youtube.com/watch?v=982b8hP_JxE
-- ⚡ Short: https://www.youtube.com/watch?v=lHI-Z4s5fXc
+- ⚡ Short: https://www.youtube.com/watch?v=t_z0iKGCx-0
