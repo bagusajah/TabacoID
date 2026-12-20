@@ -6164,5 +6164,125 @@
     "note": "Tahta dua hari berakhir: 1→3 meski delta halaman masih besar (+1.136) dan REST-diff +656 (+5,8% basis)."
    }
   ]
+ },
+ {
+  "slug": "2026-12-20",
+  "date": "2026-12-20",
+  "title": "Laporan Harian GitHub Trending — Minggu, 20 Desember 2026",
+  "summary": "",
+  "repos": [
+   {
+    "repo": "google/GNM",
+    "stars_today": 351,
+    "lang": "Python",
+    "desc": "Ekosistem terbuka model manusia parametrik 3D beserta tumpukan persepsinya, dimulai dari GNM Head",
+    "rank": 1
+   },
+   {
+    "repo": "Leonxlnx/cinetic",
+    "stars_today": 1319,
+    "lang": "TypeScript",
+    "desc": "Film peluncuran sinematik dan motion design dari kode, disutradarai coding agent Anda",
+    "rank": 2
+   },
+   {
+    "repo": "sickn33/agentic-awesome-skills",
+    "stars_today": 91,
+    "lang": "Python",
+    "desc": "3.873+ skill AI agent dapat dipakai ulang untuk Claude Code, Codex, Cursor, dan Gemini CLI, plus AAS Core",
+    "rank": 3
+   },
+   {
+    "repo": "HiveForensics-AI/knolo-core",
+    "stars_today": 21,
+    "lang": "JavaScript",
+    "desc": "Kerangka terbuka agar AI agent saling berbagi pengetahuan lewat Knowledge Image portabel yang terverifikasi",
+    "rank": 4
+   },
+   {
+    "repo": "mattpocock/skills",
+    "stars_today": 1170,
+    "lang": "Shell",
+    "desc": "Skill untuk insinyur perangkat lunak sungguhan, langsung dari direktori .agents milik penulisnya",
+    "rank": 5
+   },
+   {
+    "repo": "commaai/openpilot",
+    "stars_today": 382,
+    "lang": "Python",
+    "desc": "Sistem operasi robotika yang menyempurnakan bantuan pengemudi pada 300+ mobil yang didukung",
+    "rank": 6
+   },
+   {
+    "repo": "fastrepl/anarlog",
+    "stars_today": 595,
+    "lang": "Rust",
+    "desc": "Notepad AI open-source dan local-first untuk rapat privat — tanpa bot, SQLite lokal, BYOK",
+    "rank": 7
+   },
+   {
+    "repo": "NVIDIA/physicsnemo",
+    "stars_today": 304,
+    "lang": "Python",
+    "desc": "Kerangka kerja open-source NVIDIA untuk riset, implementasi, pelatihan, dan deployment model Physics-AI",
+    "rank": 8
+   },
+   {
+    "repo": "antirez/ds4",
+    "stars_today": 77,
+    "lang": "C",
+    "desc": "Mesin inferensi lokal DeepSeek 4 Flash dan PRO untuk Metal, CUDA, dan ROCm",
+    "rank": 9
+   },
+   {
+    "repo": "0x4m4/hexstrike-ai",
+    "stars_today": 299,
+    "lang": "Python",
+    "desc": "Server MCP yang membiarkan AI agent menjalankan 150+ tool keamanan siber secara otonom untuk pentest terotomasi",
+    "rank": 10
+   },
+   {
+    "repo": "seemoo-lab/openhaystack",
+    "stars_today": 128,
+    "lang": "Swift",
+    "desc": "Bangun 'AirTag' Anda sendiri: kerangka pelacakan perangkat Bluetooth pribadi lewat jaringan Find My Apple",
+    "rank": 11
+   },
+   {
+    "repo": "immich-app/immich",
+    "stars_today": 165,
+    "lang": "TypeScript",
+    "desc": "Solusi manajemen foto dan video self-hosted berkinerja tinggi",
+    "rank": 12
+   },
+   {
+    "repo": "google-gemini/gemini-skills",
+    "stars_today": 464,
+    "lang": "Python",
+    "desc": "Skill resmi Google untuk API, SDK, dan interaksi model/agent Gemini",
+    "rank": 13
+   },
+   {
+    "repo": "HKUDS/Vibe-Trading",
+    "stars_today": 78,
+    "lang": "Python",
+    "desc": "\"Vibe-Trading: agen perdagangan pribadi Anda\"",
+    "rank": 14
+   }
+  ],
+  "insights": [
+   {
+    "repo": "google/GNM",
+    "note": "Debut langsung di puncak dengan total 2.959 bintang dan delta halaman +351 (±13,5% basis harian)."
+   },
+   {
+    "repo": "Leonxlnx/cinetic",
+    "note": "Hari kedua di posisi runner-up dan energinya justru menguat: delta halaman +1.319 (×1,95 dari +677 kemarin) dengan REST-diff +1.302 terhadap tabel 19 Desember — +32,3% basis, tertinggi se-papan."
+   },
+   {
+    "repo": "sickn33/agentic-awesome-skills",
+    "note": "Debut di #3 dengan total 52.163 bintang — basis terbesar keempat papan setelah [skills](https://github.com/mattpocock/skills), [immich](https://github.com/immich-app/immich), dan [openpilot](https://g"
+   }
+  ]
  }
 ]
