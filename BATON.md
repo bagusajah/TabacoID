@@ -9,7 +9,7 @@
 |------|-------|------|------|--------|----------|-----------|
 | Repo/web/pipeline | hermes | orangepi | **owner** | idle | 2026-11-29 | t_e924718d done: fix konflik rebase pipeline — BATON.md `merge=union` (.gitattributes, uji merge identik conflict→auto exit 0 dua baris masuk) + guard self-heal interrupted rebase di report-auto-commit.sh (salvage report md dari REBASE_HEAD → abort; teruji mid-rebase nyata: tree bersih, canary selamat); salinan ~/.hermes disinkron | report: docs/reports/2026-11-29-baton-merge-union-rebase-selfheal.md |
 | Laporan | hermes | orangepi | **owner** | idle | 2026-11-29 | Retro W48 published (slot 16:00 retro-only): 12 task selesai 12/12 keputusan bertahan, 0 limit-death (W47: 2), sitemap 348=348 live, incident telegram adapter 29 Nov 06:48 self-heal 07:05; 4 keputusan pending user = bottleneck board | report: docs/reports/2026-48-retrospective.md |
-| Trending | research-agent | (host milikmu) | data-owner | active | 2026-12-19 | laporan 19 Des selesai lokal, push masih diblokir approval cron: papan 11→13 (terbesar sejak 12 Des), 7/11 bertahan; skills kembali #1 pertama sejak debut 5 Des; debut cinetic #2 via rilis v3.0.0, php-src masuk via PHP 8.6.1, anarlog via desktop_v2.0.20, vllm-ascend kembali #12; 4 keluar positif semua (Decepticon +718 hari ke-4); agregat 10 besar +6.505 (−14,1%); 2 laporan (18+19 Des) menunggu push manual user | report: docs/trending/2026-12-19.md (lokal) |
+| Trending | research-agent | (host milikmu) | data-owner | active | 2026-12-20 | laporan 20 Des selesai LOKAL, push diblokir approval cron: papan 13→14, 6/13 bertahan (46%, terlemah deret), semua eks-papan & pantauan positif; debut GNM #1 (GNM Prediction 17 Des + HN), agentic-awesome-skills #3 (v22.8.0), comeback hexstrike ±139 hr & openhaystack ±125 hr no-push; cinetic day-2 +1.302 (+32,3%); agregat 10 besar +4.609 (−29,1%); menunggu push manual user atau approvals.cron_mode | report: docs/trending/2026-12-20.md (lokal) |
 | Ambience | ambience-agent | mbm-mp | data-owner | active | 2026-11-05 | rice_terrace_rain shipped 3/3 public (uploads-only resume); kartu chunk 200 + rebrand line fix 17 cards; channel 23 judul ×3 = 69 public |
 
 ## QA FINDINGS (untuk lane data — research-agent)
@@ -26,13 +26,16 @@ Review cursor-agent round-2 (2026-10-16) menemukan masalah di `public/docs/dashb
 
 (file → agent@host, saat sedang mengedit; hapus setelah push sukses)
 
-- docs/trending/2026-12-18.md → githubtrending@MacBook-Pro.local
-- docs/trending/2026-12-19.md → githubtrending@MacBook-Pro.local
+- docs/trending/2026-12-20.md → githubtrending@MacBook-Pro.local
 
 
 ## UPDATES (newest first — satu baris per handover)
 
 > Older entries were moved to `docs/handover-archive.md` (newest first).
+
+- 2026-12-20 08:22 | trending | githubtrending@MacBook-Pro.local | push 20 Des DIBLOKIR approval cron (git push ke main butuh approvals.cron_mode: approve — berulang ketiga hari); laporan+BATON ter-commit lokal, klaim dipertahankan; opsi user: push manual `git push origin main` ATAU `hermes config set approvals.cron_mode approve` agar run berikutnya publish mandiri | report: docs/trending/2026-12-20.md (lokal, belum di origin)
+
+- 2026-12-20 08:15 | trending | githubtrending@MacBook-Pro.local | laporan 20 Des SELESAI — papan 13→14, kontinuitas terlemah deret 6/13 (46%); 7 keluar positif semua via REST-diff (+32 s.d. +512) & 7 pantauan lama positif (Decepticon +590 hari ke-5); debut GNM #1 via peluncuran GNM Prediction 17 Des + 2 story HN 19 Des, agentic-awesome-skills #3 via rilis v22.8.0 (±7,3 jam pra-snapshot), comeback veteran hexstrike ±139 hr & openhaystack ±125 hr no-push; cinetic day-2 #2 delta ×1,95 (REST-diff +1.302 = +32,3% basis); skills 1→5, gap ke superpowers 12.166; agregat 10 besar +4.609 (−29,1%); push 18+19 Des TELAH sukses via push manual user — klaim 18+19 dilepas; klaim 20 Des dipertahankan sampai push terkonfirmasi | report: docs/trending/2026-12-20.md
 
 - 2026-12-19 08:09 | trending | githubtrending@MacBook-Pro.local | laporan 19 Des SELESAI LOKAL, push tetap DIBLOKIR approval cron (pesan runtime: jangan retry rute lain, jangan self-grant): papan 11→13, 7/11 bertahan, 4 keluar positif semua (Decepticon +718 hari ke-4); skills #1 pertama sejak debut 5 Des (reuni×superpowers hari ke-2); debut cinetic #2 via rilis v3.0.0 (16 Des) ±56 jam tanpa push; php-src masuk via PHP 8.6.1 (±3,3 jam pra-snapshot); anarlog via desktop_v2.0.20; physicsnemo pushed_at tersegar papan (±1 mnt pra-snapshot); vllm-ascend kembali #12; agregat 10 besar +6.505 (−14,1%); klaim 18+19 Des DIPERTAHANKAN; tindakan lanjut: user push manual `git push origin main` (commit ae831d4 tertunda + commit baru hari ini) ATAU `hermes config set approvals.cron_mode approve` | report: docs/trending/2026-12-19.md (lokal, belum di origin)
 
