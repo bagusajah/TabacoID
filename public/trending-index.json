@@ -6284,5 +6284,125 @@
     "note": "Debut di #3 dengan total 52.163 bintang — basis terbesar keempat papan setelah [skills](https://github.com/mattpocock/skills), [immich](https://github.com/immich-app/immich), dan [openpilot](https://g"
    }
   ]
+ },
+ {
+  "slug": "2026-12-21",
+  "date": "2026-12-21",
+  "title": "Laporan Harian GitHub Trending — Senin, 21 Desember 2026",
+  "summary": "",
+  "repos": [
+   {
+    "repo": "google/GNM",
+    "stars_today": 1240,
+    "lang": "Python",
+    "desc": "Ekosistem terbuka model manusia parametrik 3D beserta tumpukan persepsinya, dimulai dari GNM Head",
+    "rank": 1
+   },
+   {
+    "repo": "HiveForensics-AI/knolo-core",
+    "stars_today": 327,
+    "lang": "JavaScript",
+    "desc": "Kerangka terbuka agar AI agent saling berbagi pengetahuan lewat Knowledge Image portabel yang terverifikasi",
+    "rank": 2
+   },
+   {
+    "repo": "Leonxlnx/cinetic",
+    "stars_today": 1369,
+    "lang": "TypeScript",
+    "desc": "Film peluncuran sinematik dan motion design dari kode, disutradarai coding agent Anda",
+    "rank": 3
+   },
+   {
+    "repo": "ag-ui-protocol/ag-ui",
+    "stars_today": 57,
+    "lang": "TypeScript",
+    "desc": "Protokol terbuka interaksi Agent–Pengguna untuk membawa agent ke aplikasi frontend",
+    "rank": 4
+   },
+   {
+    "repo": "1jehuang/jcode",
+    "stars_today": 180,
+    "lang": "Rust",
+    "desc": "Coding agent harness performa tinggi berbasis Rust untuk alur kerja pengembangan multi-agent berat",
+    "rank": 5
+   },
+   {
+    "repo": "antirez/ds4",
+    "stars_today": 202,
+    "lang": "C",
+    "desc": "Mesin inferensi lokal DeepSeek 4 Flash dan PRO untuk Metal, CUDA, dan ROCm",
+    "rank": 6
+   },
+   {
+    "repo": "sickn33/agentic-awesome-skills",
+    "stars_today": 613,
+    "lang": "Python",
+    "desc": "3.823+ skill AI agent dapat dipakai ulang untuk Claude Code, Codex, Cursor, dan Gemini CLI, plus AAS Core",
+    "rank": 7
+   },
+   {
+    "repo": "google-research/harness2",
+    "stars_today": 352,
+    "lang": "Python",
+    "desc": "Riset harnessing agent rekursif untuk dunia terbuka dari Google Research, dengan kertas arXiv dan panduan benchmark",
+    "rank": 8
+   },
+   {
+    "repo": "SnailSploit/Claude-Red",
+    "stars_today": 188,
+    "lang": "Python",
+    "desc": "Pustaka terkurasi skill keamanan ofensif untuk sistem skill Claude — dari SQLi hingga shellcode, evasi EDR hingga exploit development",
+    "rank": 9
+   },
+   {
+    "repo": "fastrepl/anarlog",
+    "stars_today": 533,
+    "lang": "Rust",
+    "desc": "Notepad AI open-source dan local-first untuk rapat privat — tanpa bot, SQLite lokal, BYOK",
+    "rank": 10
+   },
+   {
+    "repo": "immich-app/immich",
+    "stars_today": 682,
+    "lang": "TypeScript",
+    "desc": "Solusi manajemen foto dan video self-hosted berkinerja tinggi",
+    "rank": 11
+   },
+   {
+    "repo": "openhackai/OpenHack",
+    "stars_today": 511,
+    "lang": "TypeScript",
+    "desc": "Harness pentest open-source nomor satu untuk operasi keamanan otonom",
+    "rank": 12
+   },
+   {
+    "repo": "ZigZagBoi1/V14.00-v14.23-Research",
+    "stars_today": 42,
+    "lang": "Assembly",
+    "desc": "Riset jailbreak kernel PS5 14.00–14.23 open-source: kernel R/W selesai, klon dan bangun versi Anda sendiri",
+    "rank": 13
+   },
+   {
+    "repo": "debpalash/VoiceStudio",
+    "stars_today": 659,
+    "lang": "Python",
+    "desc": "Alternatif ElevenLabs open-source sepenuhnya lokal: kloning suara, dubbing video, transkripsi, dan audiobook dalam 646 bahasa",
+    "rank": 14
+   }
+  ],
+  "insights": [
+   {
+    "repo": "google/GNM",
+    "note": "Hari kedua di puncak dengan momentum melebar tiga setengah kali: delta halaman +1.240 (dari +351 kemarin) dan REST-diff +1.285 terhadap tabel 20 Desember — total naik 2.959 → 4.244 (+43,4% basis) dala"
+   },
+   {
+    "repo": "HiveForensics-AI/knolo-core",
+    "note": "Lonjakan terbesar se-papan pada hari kedua: dari #4 ke #2 dengan delta halaman ×15,6 (+21 → +327) dan REST-diff +358 terhadap tabel 20 Desember — 463 → 821 bintang, +77,3% basis, tertinggi di antara 1"
+   },
+   {
+    "repo": "Leonxlnx/cinetic",
+    "note": "Hari ketiga di tiga besar meski turun satu posisi ke #3, dan energinya nyaris konstan: delta halaman +1.369 (day-1 +677, day-2 +1.319, ×1,04) dengan REST-diff +1.559 terhadap tabel 20 Desember — 5.330"
+   }
+  ]
  }
 ]
