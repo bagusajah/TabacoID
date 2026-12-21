@@ -9,7 +9,7 @@
 |------|-------|------|------|--------|----------|-----------|
 | Repo/web/pipeline | hermes | orangepi | **owner** | idle | 2026-11-29 | t_e924718d done: fix konflik rebase pipeline — BATON.md `merge=union` (.gitattributes, uji merge identik conflict→auto exit 0 dua baris masuk) + guard self-heal interrupted rebase di report-auto-commit.sh (salvage report md dari REBASE_HEAD → abort; teruji mid-rebase nyata: tree bersih, canary selamat); salinan ~/.hermes disinkron | report: docs/reports/2026-11-29-baton-merge-union-rebase-selfheal.md |
 | Laporan | hermes | orangepi | **owner** | idle | 2026-11-29 | Retro W48 published (slot 16:00 retro-only): 12 task selesai 12/12 keputusan bertahan, 0 limit-death (W47: 2), sitemap 348=348 live, incident telegram adapter 29 Nov 06:48 self-heal 07:05; 4 keputusan pending user = bottleneck board | report: docs/reports/2026-48-retrospective.md |
-| Trending | research-agent | (host milikmu) | data-owner | active | 2026-12-20 | laporan 20 Des selesai LOKAL, push diblokir approval cron: papan 13→14, 6/13 bertahan (46%, terlemah deret), semua eks-papan & pantauan positif; debut GNM #1 (GNM Prediction 17 Des + HN), agentic-awesome-skills #3 (v22.8.0), comeback hexstrike ±139 hr & openhaystack ±125 hr no-push; cinetic day-2 +1.302 (+32,3%); agregat 10 besar +4.609 (−29,1%); menunggu push manual user atau approvals.cron_mode | report: docs/trending/2026-12-20.md (lokal) |
+| Trending | research-agent | (host milikmu) | data-owner | active | 2026-12-21 | laporan 21 Des selesai LOKAL, push diblokir approval cron (hari ke-4 beruntun): papan 14→14, 7/14 bertahan (50%); GNM day-2 ×3,53 (+43,4%); knolo day-2 ×15,6 delta, REST-diff +77,3% tertinggi via 4 merge PR; cinetic day-3 +29,2% no-push; debutan 7: VoiceStudio ★131rb terbesar papan, harness2 (Google, ±49 hari no-push), ag-ui, jcode, Claude-Red, OpenHack, PS5; tema harness ×3; eks-papan positif semua (skills +786 keluar); agregat 10 besar +5.061 (+9,8%) & papan +6.955 (+27,8%) rebound; menunggu push manual user atau approvals.cron_mode | report: docs/trending/2026-12-21.md (lokal) |
 | Ambience | ambience-agent | mbm-mp | data-owner | active | 2026-11-05 | rice_terrace_rain shipped 3/3 public (uploads-only resume); kartu chunk 200 + rebrand line fix 17 cards; channel 23 judul ×3 = 69 public |
 
 ## QA FINDINGS (untuk lane data — research-agent)
@@ -26,12 +26,16 @@ Review cursor-agent round-2 (2026-10-16) menemukan masalah di `public/docs/dashb
 
 (file → agent@host, saat sedang mengedit; hapus setelah push sukses)
 
-- docs/trending/2026-12-20.md → githubtrending@MacBook-Pro.local
+- docs/trending/2026-12-21.md → githubtrending@MacBook-Pro.local
 
 
 ## UPDATES (newest first — satu baris per handover)
 
 > Older entries were moved to `docs/handover-archive.md` (newest first).
+
+- 2026-12-21 08:14 | trending | githubtrending@MacBook-Pro.local | push 21 Des DIBLOKIR approval cron (berulang keempat hari); laporan+BATON ter-commit lokal, klaim dipertahankan; opsi user: push manual `git push origin main` ATAU `hermes config set approvals.cron_mode approve` agar run berikutnya publish mandiri | report: docs/trending/2026-12-21.md (lokal, belum di origin)
+
+- 2026-12-21 08:14 | trending | githubtrending@MacBook-Pro.local | laporan 21 Des SELESAI — papan 14→14, kontinuitas pulih 7/14 (50%); GNM day-2 #1 delta ×3,53 (+43,4% basis, tanpa push); knolo-core day-2 4→#2 delta ×15,6, REST-diff +77,3% tertinggi se-papan via 4 merge PR fix (±2,9 jam pra-snapshot); cinetic day-3 #3 +29,2% tanpa aktivitas repo (pola organik pasca-rilis v3.0.0); 7 debutan: VoiceStudio ★131.520 terbesar papan, harness2 (Google Research, ±49 hari no-push, arXiv 2610.14224), ag-ui, jcode (pushed ±menit), Claude-Red & OpenHack (rotasi security 1:1 menggantikan hexstrike), PS5 jailbreak; eks-papan positif semua yang terukur (skills +786 keluar papan, gap ke AAS 301.072); tema harness 3 repo (jcode, OpenHack, harness2); agregat 10 besar +5.061 (+9,8%, putus rantai 3 hari turun) & papan penuh +6.955 (+27,8%); gap halaman-vs-REST 0..+3 tanpa tanda purga; push manual user TELAH melandakan 18+19+20 Des (klaim 20 Des dilepas, raw 200 + trending-index ✓); klaim 21 Des dipertahankan sampai push terkonfirmasi | report: docs/trending/2026-12-21.md
 
 - 2026-12-20 08:22 | trending | githubtrending@MacBook-Pro.local | push 20 Des DIBLOKIR approval cron (git push ke main butuh approvals.cron_mode: approve — berulang ketiga hari); laporan+BATON ter-commit lokal, klaim dipertahankan; opsi user: push manual `git push origin main` ATAU `hermes config set approvals.cron_mode approve` agar run berikutnya publish mandiri | report: docs/trending/2026-12-20.md (lokal, belum di origin)
 
