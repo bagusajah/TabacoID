@@ -6404,5 +6404,132 @@
     "note": "Hari ketiga di tiga besar meski turun satu posisi ke #3, dan energinya nyaris konstan: delta halaman +1.369 (day-1 +677, day-2 +1.319, ×1,04) dengan REST-diff +1.559 terhadap tabel 20 Desember — 5.330"
    }
   ]
+ },
+ {
+  "slug": "2026-12-22",
+  "date": "2026-12-22",
+  "title": "Laporan Harian GitHub Trending — Selasa, 22 Desember 2026",
+  "summary": "",
+  "repos": [
+   {
+    "repo": "Leonxlnx/cinetic",
+    "stars_today": 1926,
+    "lang": "TypeScript",
+    "desc": "Film peluncuran sinematik dan motion design dari kode, disutradarai coding agent Anda",
+    "rank": 1
+   },
+   {
+    "repo": "google/GNM",
+    "stars_today": 1839,
+    "lang": "Python",
+    "desc": "Ekosistem terbuka model manusia parametrik 3D beserta tumpukan persepsinya, dimulai dari GNM Head",
+    "rank": 2
+   },
+   {
+    "repo": "openhackai/OpenHack",
+    "stars_today": 1134,
+    "lang": "TypeScript",
+    "desc": "Harness pentest open-source nomor satu untuk operasi keamanan otonom",
+    "rank": 3
+   },
+   {
+    "repo": "debpalash/VoiceStudio",
+    "stars_today": 1640,
+    "lang": "Python",
+    "desc": "Alternatif ElevenLabs open-source sepenuhnya lokal: kloning suara, dubbing video, transkripsi, dan audiobook dalam 646 bahasa",
+    "rank": 4
+   },
+   {
+    "repo": "fastrepl/anarlog",
+    "stars_today": 793,
+    "lang": "Rust",
+    "desc": "Notepad AI open-source dan local-first untuk rapat privat — tanpa bot, SQLite lokal, BYOK",
+    "rank": 5
+   },
+   {
+    "repo": "HKUDS/Vibe-Trading",
+    "stars_today": 311,
+    "lang": "Python",
+    "desc": "\"Vibe-Trading: agen perdagangan pribadi Anda\"",
+    "rank": 6
+   },
+   {
+    "repo": "NVIDIA/garak",
+    "stars_today": 678,
+    "lang": "Python",
+    "desc": "Pemindai kerentanan untuk model LLM",
+    "rank": 7
+   },
+   {
+    "repo": "scenario-labs/skills",
+    "stars_today": 115,
+    "lang": "Python",
+    "desc": "Skill produksi gambar, video, audio, dan 3D untuk AI agent lewat Scenario MCP, plus tim ahli Blender, Maya, ZBrush, Unreal, dan Unity",
+    "rank": 8
+   },
+   {
+    "repo": "affaan-m/ECC",
+    "stars_today": 616,
+    "lang": "JavaScript",
+    "desc": "Sistem optimasi performa harness agent — skill, insting, memori, keamanan, dan pengembangan riset-dulu — untuk Claude Code, Codex, Opencode, Cursor, dan lainnya",
+    "rank": 9
+   },
+   {
+    "repo": "1jehuang/jcode",
+    "stars_today": 442,
+    "lang": "Rust",
+    "desc": "Coding agent harness performa tinggi berbasis Rust untuk alur kerja pengembangan multi-agent berat",
+    "rank": 10
+   },
+   {
+    "repo": "HuskerMinion/techo5",
+    "stars_today": 159,
+    "lang": "Go",
+    "desc": "Firmware terbuka Echo Show 5 gen 1–2: Alpine Linux menggantikan Android tanpa Alexa — satelit suara Home Assistant lokal berlayar sentuh dengan wake word on-dev",
+    "rank": 11
+   },
+   {
+    "repo": "HiveForensics-AI/knolo-core",
+    "stars_today": 471,
+    "lang": "JavaScript",
+    "desc": "Kerangka terbuka agar AI agent saling berbagi pengetahuan lewat Knowledge Image portabel yang terverifikasi",
+    "rank": 12
+   },
+   {
+    "repo": "deepseek-ai/3FS",
+    "stars_today": 396,
+    "lang": "C++",
+    "desc": "Sistem berkas terdistribusi berkinerja tinggi untuk menangani beban kerja pelatihan dan inferensi AI",
+    "rank": 13
+   },
+   {
+    "repo": "ZhuLinsen/daily_stock_analysis",
+    "stars_today": 137,
+    "lang": "Python",
+    "desc": "Sistem analisis saham multi-pasar berbasis LLM: data pasar multi-sumber, berita real-time, dasbor keputusan, dan notifikasi otomatis dengan jadwal tanpa biaya",
+    "rank": 14
+   },
+   {
+    "repo": "MengTo/Skills",
+    "stars_today": 505,
+    "lang": "HTML",
+    "desc": "Skill agent untuk desainer dan builder yang memakai Codex, Claude, Cursor, dan AI coding agent lain — dari pembuat kursus DesignCode",
+    "rank": 15
+   }
+  ],
+  "insights": [
+   {
+    "repo": "Leonxlnx/cinetic",
+    "note": "Hari keempat di papan dan pertama kali memimpin: debut #2 19 Desember (★ 4.028), #2 lagi 20 Desember, #3 21 Desember, kini #1 dengan delta halaman terbesar se-papan +1.926 (day-1 +677 → day-2 +1.319 →"
+   },
+   {
+    "repo": "google/GNM",
+    "note": "Hari ketiga dan tetap di dua besar: debut #1 20 Desember (★ 2.959), #1 21 Desember (★ 4.244), kini #2 dengan total 6.668 — REST-diff +2.424 (+57,1% basis) tertinggi se-papan hari ini, delta halaman ×1"
+   },
+   {
+    "repo": "openhackai/OpenHack",
+    "note": "Lonjakan day-2 dari luar 10 besar: debut #12 21 Desember (★ 2.960, +511), kini #3 dengan delta halaman +1.134 (×2,22)."
+   }
+  ]
  }
 ]
