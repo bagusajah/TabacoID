@@ -6531,5 +6531,167 @@
     "note": "Lonjakan day-2 dari luar 10 besar: debut #12 21 Desember (★ 2.960, +511), kini #3 dengan delta halaman +1.134 (×2,22)."
    }
   ]
+ },
+ {
+  "slug": "2026-12-23",
+  "date": "2026-12-23",
+  "title": "Laporan Harian GitHub Trending — Rabu, 23 Desember 2026",
+  "summary": "",
+  "repos": [
+   {
+    "repo": "NVIDIA/NOCA",
+    "stars_today": 2518,
+    "lang": "Python",
+    "desc": "Agent computer-use NVIDIA-Labs beserta CLI untuk alur kerja desktop, browser, dan terminal di mesin target terisolasi, dengan kontrol keamanan yang berada di lu",
+    "rank": 1
+   },
+   {
+    "repo": "google/GNM",
+    "stars_today": 2312,
+    "lang": "Python",
+    "desc": "Ekosistem terbuka model manusia parametrik 3D beserta tumpukan persepsinya, dimulai dari GNM Head",
+    "rank": 2
+   },
+   {
+    "repo": "deepseek-ai/3FS",
+    "stars_today": 568,
+    "lang": "C++",
+    "desc": "Sistem berkas terdistribusi berkinerja tinggi untuk menangani beban kerja pelatihan dan inferensi AI",
+    "rank": 3
+   },
+   {
+    "repo": "kalil0321/reverse-api-engineer",
+    "stars_today": 324,
+    "lang": "Python",
+    "desc": "Rekayasa balik situs web apa pun menjadi klien API bertipe; mendukung Claude Code, Codex, Cursor, dan OpenCode",
+    "rank": 4
+   },
+   {
+    "repo": "google/skills",
+    "stars_today": 117,
+    "lang": "Python",
+    "desc": "Skill agent resmi untuk produk dan teknologi Google",
+    "rank": 5
+   },
+   {
+    "repo": "HKUDS/Vibe-Trading",
+    "stars_today": 838,
+    "lang": "Python",
+    "desc": "\"Vibe-Trading: agen perdagangan pribadi Anda\"",
+    "rank": 6
+   },
+   {
+    "repo": "NVIDIA/garak",
+    "stars_today": 1025,
+    "lang": "Python",
+    "desc": "Pemindai kerentanan untuk model LLM",
+    "rank": 7
+   },
+   {
+    "repo": "google-research/harness2",
+    "stars_today": 510,
+    "lang": "Python",
+    "desc": "Riset harnessing agent rekursif untuk dunia terbuka dari Google Research, dengan kertas arXiv dan panduan benchmark",
+    "rank": 8
+   },
+   {
+    "repo": "alibaba/open-code-review",
+    "stars_today": 63,
+    "lang": "Go",
+    "desc": "Alat code review arsitektur hibrida (pipeline deterministik + LLM agent) teruji di skala Alibaba, dengan aturan multi-bahasa presisi tingkat baris dan kompatibi",
+    "rank": 9
+   },
+   {
+    "repo": "openhackai/OpenHack",
+    "stars_today": 1089,
+    "lang": "TypeScript",
+    "desc": "Harness pentest open-source nomor satu untuk operasi keamanan otonom",
+    "rank": 10
+   },
+   {
+    "repo": "MengTo/Skills",
+    "stars_today": 920,
+    "lang": "HTML",
+    "desc": "Skill agent untuk desainer dan builder yang memakai Codex, Claude, Cursor, dan AI coding agent lain — dari pembuat kursus DesignCode",
+    "rank": 11
+   },
+   {
+    "repo": "1jehuang/jcode",
+    "stars_today": 338,
+    "lang": "Rust",
+    "desc": "Coding agent harness performa tinggi berbasis Rust untuk alur kerja pengembangan multi-agent berat",
+    "rank": 12
+   },
+   {
+    "repo": "twbs/bootstrap",
+    "stars_today": 22,
+    "lang": "JavaScript",
+    "desc": "Framework HTML, CSS, dan JavaScript paling populer untuk mengembangkan proyek web responsif dan mobile-first",
+    "rank": 13
+   },
+   {
+    "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+    "stars_today": 432,
+    "lang": "Python",
+    "desc": "Skill AI yang memberi kecerdasan desain untuk membangun UI/UX profesional lintas platform",
+    "rank": 14
+   },
+   {
+    "repo": "fastrepl/anarlog",
+    "stars_today": 802,
+    "lang": "Rust",
+    "desc": "Notepad AI open-source dan local-first untuk rapat privat — tanpa bot, SQLite lokal, BYOK",
+    "rank": 15
+   },
+   {
+    "repo": "earendil-works/pi",
+    "stars_today": 321,
+    "lang": "TypeScript",
+    "desc": "Toolkit agent AI: API LLM terpadu, agent loop, TUI, dan CLI coding agent",
+    "rank": 16
+   },
+   {
+    "repo": "Jakubantalik/transitions.dev",
+    "stars_today": 127,
+    "lang": "HTML",
+    "desc": "UI motion agent: pustaka 43+ transisi yang dirajin dan skill yang menyatu dengan alur kerja Anda",
+    "rank": 17
+   },
+   {
+    "repo": "vitejs/vite",
+    "stars_today": 42,
+    "lang": "TypeScript",
+    "desc": "Tooling frontend generasi baru — cepat!",
+    "rank": 18
+   },
+   {
+    "repo": "Leonxlnx/cinetic",
+    "stars_today": 1949,
+    "lang": "TypeScript",
+    "desc": "Film peluncuran sinematik dan motion design dari kode, disutradarai coding agent Anda",
+    "rank": 19
+   },
+   {
+    "repo": "hacksider/Deep-Live-Cam",
+    "stars_today": 417,
+    "lang": "Python",
+    "desc": "Face swap real-time dan deepfake video satu klik hanya dari satu gambar",
+    "rank": 20
+   }
+  ],
+  "insights": [
+   {
+    "repo": "NVIDIA/NOCA",
+    "note": "Debut langsung di puncak dengan delta halaman terbesar se-papan +2.518."
+   },
+   {
+    "repo": "google/GNM",
+    "note": "Hari keempat dan tetap di dua besar: #1 20–21 Desember, #2 dua hari terakhir."
+   },
+   {
+    "repo": "deepseek-ai/3FS",
+    "note": "Lompatan rank terbesar se-papan: #13 → #3 pada hari kedua."
+   }
+  ]
  }
 ]
