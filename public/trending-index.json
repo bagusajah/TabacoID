@@ -6693,5 +6693,181 @@
     "note": "Lompatan rank terbesar se-papan: #13 → #3 pada hari kedua."
    }
   ]
+ },
+ {
+  "slug": "2026-12-24",
+  "date": "2026-12-24",
+  "title": "Laporan Harian GitHub Trending — Kamis, 24 Desember 2026",
+  "summary": "",
+  "repos": [
+   {
+    "repo": "mlflow/mlflow",
+    "stars_today": 14,
+    "lang": "Python",
+    "desc": "Platform AI engineering open source untuk agent, LLM, dan model ML — debug, evaluasi, monitor, dan optimalkan aplikasi AI produksi",
+    "rank": 1
+   },
+   {
+    "repo": "pydantic/pydantic",
+    "stars_today": 34,
+    "lang": "Python",
+    "desc": "Validasi data memakai type hints Python",
+    "rank": 2
+   },
+   {
+    "repo": "apache/kafka",
+    "stars_today": 17,
+    "lang": "Java",
+    "desc": "Platform streaming event terdistribusi Apache Kafka",
+    "rank": 3
+   },
+   {
+    "repo": "sveltejs/svelte",
+    "stars_today": 24,
+    "lang": "JavaScript",
+    "desc": "Web development untuk semua orang — framework reaktif tanpa virtual DOM",
+    "rank": 5
+   },
+   {
+    "repo": "golang/go",
+    "stars_today": 45,
+    "lang": "Go",
+    "desc": "Bahasa pemrograman Go",
+    "rank": 6
+   },
+   {
+    "repo": "dmlc/xgboost",
+    "stars_today": 5,
+    "lang": "C++",
+    "desc": "Pustaka gradient boosting terdistribusi dan portabel untuk Python, R, Java, Scala, dan C",
+    "rank": 7
+   },
+   {
+    "repo": "vllm-project/vllm",
+    "stars_today": 55,
+    "lang": "Python",
+    "desc": "Mesin inferensi dan serving LLM throughput tinggi dan hemat memori",
+    "rank": 8
+   },
+   {
+    "repo": "n8n-io/n8n",
+    "stars_today": 139,
+    "lang": "TypeScript",
+    "desc": "Platform otomasi alur kerja fair-code berkapabilitas AI native; visual + kode, self-host atau cloud, 400+ integrasi",
+    "rank": 9
+   },
+   {
+    "repo": "electron/electron",
+    "stars_today": 17,
+    "lang": "C++",
+    "desc": "Bangun aplikasi desktop lintas platform dengan JavaScript, HTML, dan CSS",
+    "rank": 10
+   },
+   {
+    "repo": "eslint/eslint",
+    "stars_today": 4,
+    "lang": "JavaScript",
+    "desc": "Temukan dan perbaiki masalah pada JavaScript Anda",
+    "rank": 11
+   },
+   {
+    "repo": "ruvnet/RuView",
+    "stars_today": 649,
+    "lang": "Rust",
+    "desc": "Mengubah sinyal WiFi biasa menjadi intelijen spasial real-time, pemantauan tanda vital, dan deteksi kehadiran — tanpa satu piksel video pun",
+    "rank": 12
+   },
+   {
+    "repo": "gohugoio/hugo",
+    "stars_today": 14,
+    "lang": "Go",
+    "desc": "Framework pembangun situs tercepat di dunia",
+    "rank": 13
+   },
+   {
+    "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+    "stars_today": 1249,
+    "lang": "Python",
+    "desc": "Skill AI pemberi kecerdasan desain untuk membangun UI/UX profesional lintas platform",
+    "rank": 14
+   },
+   {
+    "repo": "mongodb/mongo",
+    "stars_today": 7,
+    "lang": "C++",
+    "desc": "Basis data MongoDB",
+    "rank": 15
+   },
+   {
+    "repo": "keycloak/keycloak",
+    "stars_today": 23,
+    "lang": "Java",
+    "desc": "Manajemen identitas dan akses (IAM) open source untuk aplikasi dan layanan modern",
+    "rank": 16
+   },
+   {
+    "repo": "kalil0321/reverse-api-engineer",
+    "stars_today": 851,
+    "lang": "Python",
+    "desc": "Rekayasa balik situs web apa pun menjadi klien API bertipe; mendukung Claude Code, Codex, Cursor, dan OpenCode",
+    "rank": 17
+   },
+   {
+    "repo": "NVIDIA/NOCA",
+    "stars_today": 2957,
+    "lang": "Python",
+    "desc": "Agent computer-use NVIDIA beserta CLI untuk alur kerja desktop, browser, dan terminal di mesin target terisolasi",
+    "rank": 18
+   },
+   {
+    "repo": "earendil-works/pi",
+    "stars_today": 526,
+    "lang": "TypeScript",
+    "desc": "Toolkit agent AI: API LLM terpadu, agent loop, TUI, dan CLI coding agent",
+    "rank": 19
+   },
+   {
+    "repo": "appwrite/appwrite",
+    "stars_today": 34,
+    "lang": "TypeScript",
+    "desc": "Cloud open source untuk agent & dev: Auth, Database, Storage, Functions, Messaging, Hosting, Realtime, WAF",
+    "rank": 20
+   },
+   {
+    "repo": "alibaba/open-code-review",
+    "stars_today": 414,
+    "lang": "Go",
+    "desc": "Alat code review arsitektur hibrida teruji skala Alibaba: pipeline deterministik + LLM agent dengan aturan multi-bahasa presisi tingkat baris",
+    "rank": 21
+   },
+   {
+    "repo": "mrdoob/three.js",
+    "stars_today": 150,
+    "lang": "JavaScript",
+    "desc": "Pustaka JavaScript 3D",
+    "rank": 22
+   },
+   {
+    "repo": "evanw/esbuild",
+    "stars_today": 4,
+    "lang": "Go",
+    "desc": "Bundler web yang sangat cepat",
+    "rank": 23
+   }
+  ],
+  "insights": [
+   {
+    "repo": "mlflow/mlflow",
+    "note": "Papan hari ini dikuasai repo mapan, dan mlflow (dibuat 2018) mengambil tahta dengan delta hanya +14 — jelas tanda algoritma papan berputar, karena tak ada repo lain di 10 besar yang delta-nya di bawah"
+   },
+   {
+    "repo": "pydantic/pydantic",
+    "note": "Pustaka validasi data ber-type-hints (dibuat 2017) masuk #2 tanpa satu pun pemicu segar yang terukur."
+   },
+   {
+    "repo": "apache/kafka",
+    "note": "Veteran tertua di 10 besar: repo dibuat Agustus 2011 (±15,4 tahun) dan tetap digerakkan komit harian."
+   }
+  ]
  }
 ]
