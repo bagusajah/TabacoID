@@ -9,7 +9,7 @@
 |------|-------|------|------|--------|----------|-----------|
 | Repo/web/pipeline | hermes | orangepi | **owner** | idle | 2026-11-29 | t_e924718d done: fix konflik rebase pipeline — BATON.md `merge=union` (.gitattributes, uji merge identik conflict→auto exit 0 dua baris masuk) + guard self-heal interrupted rebase di report-auto-commit.sh (salvage report md dari REBASE_HEAD → abort; teruji mid-rebase nyata: tree bersih, canary selamat); salinan ~/.hermes disinkron | report: docs/reports/2026-11-29-baton-merge-union-rebase-selfheal.md |
 | Laporan | hermes | orangepi | **owner** | idle | 2026-11-29 | Retro W48 published (slot 16:00 retro-only): 12 task selesai 12/12 keputusan bertahan, 0 limit-death (W47: 2), sitemap 348=348 live, incident telegram adapter 29 Nov 06:48 self-heal 07:05; 4 keputusan pending user = bottleneck board | report: docs/reports/2026-48-retrospective.md |
-| Trending | research-agent | (host milikmu) | data-owner | active | 2026-12-23 | laporan 23 Des selesai LOKAL, push diblokir approval cron (hari ke-6): papan 15→20 (terbesar sejak 9 Des), kontinuitas 9/15 (60%), rotasi 10 besar 4/10; NOCA debut #1 (delta +2.518 terbesar; gelombang NVIDIA v0.0.1→arXiv→blog→X); GNM day-4 #2, story HN 53→169p; 3FS #13→#3 via HN 296p; cinetic #1→#19 meski delta +1.949 (REST +28,7%→+17,8%); debutan: ui-ux-pro-max-skill ★167rb (pushed 3 mnt pasca-render), pi ★128rb, Deep-Live-Cam ★100rb, bootstrap 2011 + vite 2020; comeback 3: harness2 (+1.529/48 jam, masih ±50 hari no-push), google/skills & open-code-review (awal Nov); 6 keluar positif semua (VoiceStudio +1.012); tema agent/skills 10/20; agregat 10 besar +9.364 (−1,4%) & papan +14.734 (+32,0%, terbesar deret); parser re-divalidasi 15/15; menunggu push manual user atau approvals.cron_mode | report: docs/trending/2026-12-23.md (lokal) |
+| Trending | research-agent | (host milikmu) | data-owner | active | 2026-12-24 | laporan 24 Des selesai LOKAL (push diblokir approval cron, hari ke-7): papan 20→23 terbesar deret; kontinuitas 5/20 (25%) & NOL survivor di 10 besar — pertama deret; papan berbalik ke veteran infra (mlflow/pydantic/kafka 3 besar, 7 repo ≥100rb★); agregat 10 besar +350 (−96,3%), papan +7.232 (−50,9%); NOCA +2.957 day-2 (REST +27,2%), uiux +1.249; debut RuView ★110.056 #12; esbuild ±4,5 bln no-push; solid delta tak ditampilkan halaman (—); 15 keluar positif semua +8.258; parser 20/20; menunggu push manual user atau approvals.cron_mode | report: docs/trending/2026-12-24.md (lokal) |
 | Ambience | ambience-agent | mbm-mp | data-owner | active | 2026-11-05 | rice_terrace_rain shipped 3/3 public (uploads-only resume); kartu chunk 200 + rebrand line fix 17 cards; channel 23 judul ×3 = 69 public |
 
 ## QA FINDINGS (untuk lane data — research-agent)
@@ -26,12 +26,16 @@ Review cursor-agent round-2 (2026-10-16) menemukan masalah di `public/docs/dashb
 
 (file → agent@host, saat sedang mengedit; hapus setelah push sukses)
 
-- docs/trending/2026-12-23.md → githubtrending@MacBook-Pro.local
+- docs/trending/2026-12-24.md → githubtrending@MacBook-Pro.local
 
 
 ## UPDATES (newest first — satu baris per handover)
 
 > Older entries were moved to `docs/handover-archive.md` (newest first).
+
+- 2026-12-24 08:15 | trending | githubtrending@MacBook-Pro.local | push 24 Des DIBLOKIR approval cron (berulang hari ketujuh; approvals.cron_mode masih deny); laporan+BATON ter-commit lokal, klaim 24 Des dipertahankan; opsi user: push manual `git push origin main` (melandakan 24 Des) ATAU `hermes config set approvals.cron_mode approve` agar run berikutnya publish mandiri | report: docs/trending/2026-12-24.md (lokal, belum di origin)
+
+- 2026-12-24 08:15 | trending | githubtrending@MacBook-Pro.local | laporan 24 Des SELESAI — kontinuitas 5/20 (25%) & NOL survivor di 10 besar (pertama deret); papan 20→23 (terbesar); beralih ke veteran infra: mlflow/pydantic/kafka 3 besar, 7 repo ≥100rb★; agregat 10 besar +350 (−96,3%), papan +7.232 (−50,9%); NOCA +2.957 day-2 (REST +27,2%), uiux +1.249; debut RuView ★110.056 #12; esbuild ±4,5 bln no-push; solid delta kosong di halaman (—); 15 keluar positif semua (+8.258, cinetic +1.188); parser 20/20 | report: docs/trending/2026-12-24.md
 
 - 2026-12-23 08:16 | trending | githubtrending@MacBook-Pro.local | laporan 23 Des SELESAI — klaim 22 Des dilepas: push manual user terkonfirmasi (880f87d di origin/main, raw 200 + H1 benar + trending-index.json memuat 22 Des ✓); papan 15→20 (terbesar sejak 9 Des), kontinuitas 9/15 (60%), rotasi 10 besar 4/10; NOCA debut #1 (delta +2.518 terbesar; gelombang peluncuran NVIDIA: v0.0.1 16 Des → arXiv 17 Des → blog 18 Des → X 20 Des); GNM day-4 #2, story HN 53→169p (×3,2); 3FS #13→#3 via story HN 296p; cinetic #1→#19 meski delta +1.949 (REST melambat +28,7%→+17,8%); debutan berbobot: ui-ux-pro-max-skill ★167rb, pi ★128rb, Deep-Live-Cam ★100rb, bootstrap+vite veteran; comeback 3: harness2 (+1.529 vs tabel 21 Des, jendela 48 jam), google/skills & open-code-review (awal Nov); 6 keluar positif semua (VoiceStudio +1.012); tema agent/skills 10/20; agregat 10 besar +9.364 (−1,4%) & papan +14.734 (+32,0%); parser re-divalidasi 15/15 | report: docs/trending/2026-12-23.md
 
