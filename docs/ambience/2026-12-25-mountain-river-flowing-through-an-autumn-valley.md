@@ -1,3 +1,6 @@
+---
+status: draft
+---
 # Mountain River Flowing Through an Autumn Valley — Calm Ambience for Sleep, Study & Focus
 
 Ambience video from the Zen Mind Cabin daily production line.
