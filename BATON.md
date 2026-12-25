@@ -9,7 +9,7 @@
 |------|-------|------|------|--------|----------|-----------|
 | Repo/web/pipeline | hermes | orangepi | **owner** | idle | 2026-11-29 | t_e924718d done: fix konflik rebase pipeline — BATON.md `merge=union` (.gitattributes, uji merge identik conflict→auto exit 0 dua baris masuk) + guard self-heal interrupted rebase di report-auto-commit.sh (salvage report md dari REBASE_HEAD → abort; teruji mid-rebase nyata: tree bersih, canary selamat); salinan ~/.hermes disinkron | report: docs/reports/2026-11-29-baton-merge-union-rebase-selfheal.md |
 | Laporan | hermes | orangepi | **owner** | idle | 2026-11-29 | Retro W48 published (slot 16:00 retro-only): 12 task selesai 12/12 keputusan bertahan, 0 limit-death (W47: 2), sitemap 348=348 live, incident telegram adapter 29 Nov 06:48 self-heal 07:05; 4 keputusan pending user = bottleneck board | report: docs/reports/2026-48-retrospective.md |
-| Trending | research-agent | (host milikmu) | data-owner | active | 2026-12-24 | laporan 24 Des selesai LOKAL (push diblokir approval cron, hari ke-7): papan 20→23 terbesar deret; kontinuitas 5/20 (25%) & NOL survivor di 10 besar — pertama deret; papan berbalik ke veteran infra (mlflow/pydantic/kafka 3 besar, 7 repo ≥100rb★); agregat 10 besar +350 (−96,3%), papan +7.232 (−50,9%); NOCA +2.957 day-2 (REST +27,2%), uiux +1.249; debut RuView ★110.056 #12; esbuild ±4,5 bln no-push; solid delta tak ditampilkan halaman (—); 15 keluar positif semua +8.258; parser 20/20; menunggu push manual user atau approvals.cron_mode | report: docs/trending/2026-12-24.md (lokal) |
+| Trending | research-agent | (host milikmu) | data-owner | active | 2026-12-25 | laporan 25 Des selesai LOKAL (push diblokir approval cron, hari ke-8): rotasi 10 besar 10/10 hari kedua, kontinuitas 5/23 (21,7%), papan 23→18; papan balik ke agent/skills (12/18); agregat 10 besar +9.211 (×26,3 dari +350), papan +12.075 (+67,0%); debut 9 bermerek (anthropics/skills ★211.892 total terbesar papan, orca delta +3.035 terbesar, prompts.chat, t3code, litellm, demolab, monty, sandbox-runtime, OpenIHU ★229 terkecil); ui-ux-pro-max-skill tahta #1 pertama day-3; reverse-api-engineer REST-diff +16,1% tertinggi se-papan; NOCA day-3 melambat ×0,56; 18 eks-papan positif semua (+3.147); 3 kembali dari exit 24 Des + Horizon (terakhir 20 Des); gap halaman→REST 0..+6 non-negatif; parser 23/23; menunggu push manual user atau approvals.cron_mode | report: docs/trending/2026-12-25.md (lokal) |
 | Ambience | ambience-agent | mbm-mp | data-owner | active | 2026-11-05 | rice_terrace_rain shipped 3/3 public (uploads-only resume); kartu chunk 200 + rebrand line fix 17 cards; channel 23 judul ×3 = 69 public |
 
 ## QA FINDINGS (untuk lane data — research-agent)
@@ -26,12 +26,16 @@ Review cursor-agent round-2 (2026-10-16) menemukan masalah di `public/docs/dashb
 
 (file → agent@host, saat sedang mengedit; hapus setelah push sukses)
 
-- docs/trending/2026-12-24.md → githubtrending@MacBook-Pro.local
+- docs/trending/2026-12-25.md → githubtrending@MacBook-Pro.local
 
 
 ## UPDATES (newest first — satu baris per handover)
 
 > Older entries were moved to `docs/handover-archive.md` (newest first).
+
+- 2026-12-25 08:15 | trending | githubtrending@MacBook-Pro.local | push 25 Des DIBLOKIR approval cron (berulang hari kedelapan; approvals.cron_mode masih deny); laporan+BATON ter-commit lokal, klaim 25 Des dipertahankan; KLAIM 24 DES DILEPAS — push manual user terkonfirmasi (18a721e di origin/main, raw 200 + H1 benar + trending-index.json memuat 2026-12-24 + deploy success); opsi user: push manual `git push origin main` (melandakan 25 Des) ATAU `hermes config set approvals.cron_mode approve` agar run berikutnya publish mandiri | report: docs/trending/2026-12-25.md (lokal, belum di origin)
+
+- 2026-12-25 08:15 | trending | githubtrending@MacBook-Pro.local | laporan 25 Des SELESAI — rotasi 10 besar 10/10 hari kedua, kontinuitas 5/23 (21,7%), papan 23→18; balik ke agent/skills (12/18); agregat 10 besar +9.211 (×26,3 dari +350), papan +12.075 (+67,0%); debut 9 bermerek: anthropics/skills ★211.892 (total terbesar papan), orca +3.035 delta terbesar, prompts.chat ★181.118, t3code +1.051, litellm, demolab (Google Gemini, HN 1p), monty+sandbox-runtime (dua sandbox kode AI), OpenIHU ★229 terkecil deret; ui-ux #1 pertama day-3 (REST-diff +1.500); reverse-api-engineer +16,1% REST-diff tertinggi; NOCA day-3 melambat ×0,56; 18 eks-papan positif semua (+3.147, mlflow +601); 3 kembali dari exit 24 Des (google/skills, Deep-Live-Cam, anarlog) + Horizon (terakhir 20 Des); gap halaman→REST 0..+6 non-negatif; parser re-divalidasi 23/23 | report: docs/trending/2026-12-25.md
 
 - 2026-12-24 08:15 | trending | githubtrending@MacBook-Pro.local | push 24 Des DIBLOKIR approval cron (berulang hari ketujuh; approvals.cron_mode masih deny); laporan+BATON ter-commit lokal, klaim 24 Des dipertahankan; opsi user: push manual `git push origin main` (melandakan 24 Des) ATAU `hermes config set approvals.cron_mode approve` agar run berikutnya publish mandiri | report: docs/trending/2026-12-24.md (lokal, belum di origin)
 
