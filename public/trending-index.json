@@ -6869,5 +6869,153 @@
     "note": "Veteran tertua di 10 besar: repo dibuat Agustus 2011 (±15,4 tahun) dan tetap digerakkan komit harian."
    }
   ]
+ },
+ {
+  "slug": "2026-12-25",
+  "date": "2026-12-25",
+  "title": "Laporan Harian GitHub Trending — Jumat, 25 Desember 2026",
+  "summary": "",
+  "repos": [
+   {
+    "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+    "stars_today": 1251,
+    "lang": "Python",
+    "desc": "Skill AI pemberi kecerdasan desain untuk membangun UI/UX profesional lintas platform",
+    "rank": 1
+   },
+   {
+    "repo": "google-gemini/demolab",
+    "stars_today": 560,
+    "lang": "JavaScript",
+    "desc": "Skills, prompt, dan skrip untuk membangun serta mereproduksi demo model Gemini",
+    "rank": 2
+   },
+   {
+    "repo": "google/skills",
+    "stars_today": 267,
+    "lang": "Python",
+    "desc": "Agent Skills untuk produk dan teknologi Google",
+    "rank": 3
+   },
+   {
+    "repo": "NVIDIA/NOCA",
+    "stars_today": 1669,
+    "lang": "Python",
+    "desc": "NVIDIA Open Computer Agent: agent computer-use dan CLI untuk alur kerja desktop, browser, dan terminal di mesin target terisolasi",
+    "rank": 4
+   },
+   {
+    "repo": "earendil-works/pi",
+    "stars_today": 422,
+    "lang": "TypeScript",
+    "desc": "Toolkit agent AI: API LLM terpadu, agent loop, TUI, dan CLI coding agent",
+    "rank": 5
+   },
+   {
+    "repo": "stablyai/orca",
+    "stars_today": 3035,
+    "lang": "TypeScript",
+    "desc": "Jalankan armada bot dengan langgananmu sendiri (Claude Code, Grok, Agy, Codex) — tersedia di desktop, mobile, dan runtime remote",
+    "rank": 6
+   },
+   {
+    "repo": "kalil0321/reverse-api-engineer",
+    "stars_today": 986,
+    "lang": "Python",
+    "desc": "Rekayasa balik situs web apa pun menjadi klien API bertipe; mendukung Claude Code, Codex, Cursor, dan OpenCode",
+    "rank": 7
+   },
+   {
+    "repo": "f/prompts.chat",
+    "stars_today": 127,
+    "lang": "MDX",
+    "desc": "F.k.a. Awesome ChatGPT Prompts — berbagi, menemukan, dan mengumpulkan prompt komunitas; gratis, open source, dan self-host dengan privasi penuh",
+    "rank": 8
+   },
+   {
+    "repo": "hacksider/Deep-Live-Cam",
+    "stars_today": 450,
+    "lang": "Python",
+    "desc": "Face swap real-time dan video deepfake sekali klik cukup dengan satu gambar",
+    "rank": 9
+   },
+   {
+    "repo": "alibaba/open-code-review",
+    "stars_today": 444,
+    "lang": "Go",
+    "desc": "Alat code review arsitektur hibrida teruji skala Alibaba: pipeline deterministik + LLM agent dengan aturan multi-bahasa presisi tingkat baris",
+    "rank": 10
+   },
+   {
+    "repo": "BerriAI/litellm",
+    "stars_today": 75,
+    "lang": "Python",
+    "desc": "AI gateway tercepat dan teringan ber-core Rust: panggil 100+ API LLM format OpenAI dengan pelacakan biaya, guardrails, dan load balancing",
+    "rank": 11
+   },
+   {
+    "repo": "fastrepl/anarlog",
+    "stars_today": 373,
+    "lang": "Rust",
+    "desc": "Notepad AI lokal-first untuk rapat privat: tanpa bot, SQLite lokal, BYOK, alternatif Rust/GPUI native Granola",
+    "rank": 12
+   },
+   {
+    "repo": "anthropics/skills",
+    "stars_today": 414,
+    "lang": "Python",
+    "desc": "Repositori publik Agent Skills dari Anthropic",
+    "rank": 13
+   },
+   {
+    "repo": "pingdotgg/t3code",
+    "stars_today": 1051,
+    "lang": "TypeScript",
+    "desc": "Cara terbaik mengendalikan Claude Code, Codex, dan lainnya dari komputer atau ponsel apa pun",
+    "rank": 14
+   },
+   {
+    "repo": "anthropics/sandbox-runtime",
+    "stars_today": 435,
+    "lang": "TypeScript",
+    "desc": "Alat sandboxing ringan untuk membatasi filesystem dan jaringan proses arbitrer di level OS tanpa container",
+    "rank": 15
+   },
+   {
+    "repo": "pydantic/monty",
+    "stars_today": 118,
+    "lang": "Rust",
+    "desc": "Sandbox Python aman, ditulis dalam Rust, untuk kode yang ditulis AI",
+    "rank": 16
+   },
+   {
+    "repo": "Thysrael/Horizon",
+    "stars_today": 361,
+    "lang": "Python",
+    "desc": "Radar berita pribadi bertenaga AI yang membuat briefing harian dalam bahasa Inggris & Mandarin",
+    "rank": 17
+   },
+   {
+    "repo": "x119/OpenIHU",
+    "stars_today": 37,
+    "lang": "Python",
+    "desc": "Kendalikan Volvo-mu sendiri",
+    "rank": 18
+   }
+  ],
+  "insights": [
+   {
+    "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+    "note": "Tahta #1 pertama bagi skill desain UI/UX ini pada hari ketiganya di papan: debut 23 Desember (±167 ribu ★), #14 kemarin (+1.249), kini #1 dengan delta +1.251."
+   },
+   {
+    "repo": "google-gemini/demolab",
+    "note": "Debut langsung di #2: repositori resmi organisasi google-gemini berisi \"Skills, prompts, and scripts used to build and reproduce Gemini model demos\", dibuat 20 Oktober 2026 (baru ±2 bulan), kini ★ 9.3"
+   },
+   {
+    "repo": "google/skills",
+    "note": "Kembali ke #3 hanya sehari setelah keluar dari papan 24 Desember: baseline REST run kemarin 27.158 → kini 27.449 = +291 (+1,1%) — pertumbuhan tak pernah berhenti selama absen."
+   }
+  ]
  }
 ]
