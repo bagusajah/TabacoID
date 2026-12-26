@@ -7017,5 +7017,132 @@
     "note": "Kembali ke #3 hanya sehari setelah keluar dari papan 24 Desember: baseline REST run kemarin 27.158 → kini 27.449 = +291 (+1,1%) — pertumbuhan tak pernah berhenti selama absen."
    }
   ]
+ },
+ {
+  "slug": "2026-12-26",
+  "date": "2026-12-26",
+  "title": "Laporan Harian GitHub Trending — Sabtu, 26 Desember 2026",
+  "summary": "",
+  "repos": [
+   {
+    "repo": "Thysrael/Horizon",
+    "stars_today": 950,
+    "lang": "Python",
+    "desc": "Radar berita pribadi bertenaga AI yang membuat briefing harian dalam bahasa Inggris & Mandarin",
+    "rank": 1
+   },
+   {
+    "repo": "ccch1mneyyy/dsh-Go",
+    "stars_today": 2375,
+    "lang": "Dart",
+    "desc": "Bawa agent coding (DeepSeek Harness, Claude Code, Codex, Antigravity) dalam kantong: berjalan native di ponsel dan bisa mengendalikan komputermu dari jauh",
+    "rank": 2
+   },
+   {
+    "repo": "google-gemini/demolab",
+    "stars_today": 870,
+    "lang": "JavaScript",
+    "desc": "Skills, prompt, dan skrip untuk membangun serta mereproduksi demo model Gemini",
+    "rank": 3
+   },
+   {
+    "repo": "alibaba/open-code-review",
+    "stars_today": 469,
+    "lang": "Go",
+    "desc": "Alat code review arsitektur hibrida teruji skala Alibaba: pipeline deterministik + LLM agent dengan aturan multi-bahasa presisi tingkat baris",
+    "rank": 4
+   },
+   {
+    "repo": "mlflow/mlflow",
+    "stars_today": 69,
+    "lang": "Python",
+    "desc": "Platform AI engineering open source untuk agent, LLM, dan model ML — debug, evaluasi, monitor, dan optimalkan aplikasi AI kualitas produksi sambil mengendalikan",
+    "rank": 5
+   },
+   {
+    "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+    "stars_today": 1962,
+    "lang": "Python",
+    "desc": "Skill AI pemberi kecerdasan desain untuk membangun UI/UX profesional lintas platform",
+    "rank": 6
+   },
+   {
+    "repo": "kalil0321/reverse-api-engineer",
+    "stars_today": 1504,
+    "lang": "Python",
+    "desc": "Rekayasa balik situs web apa pun menjadi klien API bertipe; mendukung Claude Code, Codex, Cursor, dan OpenCode",
+    "rank": 7
+   },
+   {
+    "repo": "Gamer92000/echo-dot-assist",
+    "stars_today": 281,
+    "lang": "C",
+    "desc": "Ubah Amazon Echo (Echo Dot 3/2, Echo 2) menjadi satelit suara Home Assistant lokal: mikrofon dan wake word Amazon tetap dipakai, Alexa diganti daemon C kecil be",
+    "rank": 8
+   },
+   {
+    "repo": "ccch1mneyyy/dsh-TUI",
+    "stars_today": 83,
+    "lang": "TypeScript",
+    "desc": "Plugin TUI rekomendasi resmi DSH: performa tinggi, hemat resource, ikan paus piksel lucu, interaksi mouse mulus, instal satu perintah via npm",
+    "rank": 9
+   },
+   {
+    "repo": "pydantic/monty",
+    "stars_today": 294,
+    "lang": "Rust",
+    "desc": "Sandbox Python aman, ditulis dalam Rust, untuk kode yang ditulis AI",
+    "rank": 10
+   },
+   {
+    "repo": "armanlife/arman-vpn-client",
+    "stars_today": 340,
+    "lang": "Go",
+    "desc": "Klien VPN Firefox tak resmi untuk Android, Windows, macOS, dan Linux; bekerja dengan akun Mozilla-mu",
+    "rank": 11
+   },
+   {
+    "repo": "thesysdev/openui",
+    "stars_today": 354,
+    "lang": "TypeScript",
+    "desc": "Standar terbuka untuk Generative UI",
+    "rank": 12
+   },
+   {
+    "repo": "BerriAI/litellm",
+    "stars_today": 271,
+    "lang": "Python",
+    "desc": "AI gateway tercepat dan teringan ber-core Rust: panggil 100+ API LLM format OpenAI dengan pelacakan biaya, guardrails, dan load balancing",
+    "rank": 13
+   },
+   {
+    "repo": "0x0funky/agent-sprite-forge",
+    "stars_today": 142,
+    "lang": "Python",
+    "desc": "Skill agent yang mengubah permintaan menjadi seni game 2D: karakter, gerakan, peta, hingga game utuh yang bisa dimainkan di browser",
+    "rank": 14
+   },
+   {
+    "repo": "pingdotgg/t3code",
+    "stars_today": 1281,
+    "lang": "TypeScript",
+    "desc": "Cara terbaik mengendalikan Claude Code, Codex, dan lainnya dari komputer atau ponsel apa pun",
+    "rank": 15
+   }
+  ],
+  "insights": [
+   {
+    "repo": "Thysrael/Horizon",
+    "note": "Tahta #1 pada hari keduanya di papan: kemarin masuk di #17 (+361), hari ini melompat ke #1 dengan +950 (REST-diff terhadap tabel terbit 25 Desember +1.128, +6,7%)."
+   },
+   {
+    "repo": "ccch1mneyyy/dsh-Go",
+    "note": "Debut langsung #2 dengan delta halaman terbesar se-papan (+2.375): aplikasi Dart/Flutter yang membawa agent coding — DeepSeek Harness, Claude Code, Codex, Antigravity — \"ke dalam kantong\", berjalan na"
+   },
+   {
+    "repo": "google-gemini/demolab",
+    "note": "Hari kedua di papan, turun satu anak tangga 2→3 tetapi deltanya justru naik ×1,55: +560 kemarin menjadi +870 hari ini (REST +807, +8,6% terhadap tabel terbit 25 Desember)."
+   }
+  ]
  }
 ]
